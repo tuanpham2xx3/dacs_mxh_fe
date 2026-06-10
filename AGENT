@@ -1,0 +1,66 @@
+# Agent Instructions
+
+## Scope
+
+This file applies to the whole repository.
+
+## Progress Reporting Requirement
+
+After every implementation, the agent must create a progress report as an `.html` file inside the `docs/` directory.
+
+An implementation means any completed change to code, configuration, documentation, tests, assets, or project structure.
+
+## Report Location And Naming
+
+Progress reports must be saved under:
+
+```text
+docs/
+```
+
+Use this naming pattern:
+
+```text
+progress-report-YYYY-MM-DD-short-description.html
+```
+
+Examples:
+
+```text
+docs/progress-report-2026-06-10-agent-instructions.html
+docs/progress-report-2026-06-10-typescript-setup.html
+docs/progress-report-2026-06-10-tailwind-config.html
+```
+
+## Required Report Content
+
+Each HTML report must include:
+
+- Date of the implementation.
+- Short title.
+- Summary of what changed.
+- Files created or modified.
+- Verification performed.
+- Known issues, skipped checks, or follow-up work.
+
+## Report Format
+
+The report must be valid standalone HTML and should be readable directly in a browser.
+
+Use a simple structure:
+
+- `<!doctype html>`
+- `<html lang="vi">`
+- `<head>` with UTF-8 charset and a clear title.
+- `<body>` with headings, lists, and concise status sections.
+
+## Workflow
+
+For each implementation:
+
+1. Make the requested changes.
+2. Run the relevant verification command when practical.
+3. Create or update the matching HTML progress report in `docs/`.
+4. Mention the report path in the final response.
+
+If verification cannot be run, the report must explicitly say why.
