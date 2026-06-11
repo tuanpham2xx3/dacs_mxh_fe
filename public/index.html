@@ -10,6 +10,21 @@
       content="Web site created using create-react-app"
     />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/Logo.png" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("itn-theme");
+          var nextTheme = theme === "light" || theme === "dark" ? theme : "dark";
+          document.documentElement.dataset.theme = nextTheme;
+          document.documentElement.classList.toggle("dark", nextTheme === "dark");
+          document.documentElement.style.colorScheme = nextTheme;
+        } catch (error) {
+          document.documentElement.dataset.theme = "dark";
+          document.documentElement.classList.add("dark");
+          document.documentElement.style.colorScheme = "dark";
+        }
+      })();
+    </script>
     <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/

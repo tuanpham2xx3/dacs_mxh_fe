@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress Report - Vietnamese UI Taste Sync</title>
+    <style>
+      body {
+        margin: 0;
+        background: #050505;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+      }
+
+      section {
+        margin-top: 16px;
+        padding: 20px;
+        border: 1px solid #27272a;
+        border-radius: 12px;
+        background: #111111;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 12px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      code {
+        border-radius: 4px;
+        background: #27272a;
+        color: #facc15;
+        padding: 2px 5px;
+      }
+
+      .meta,
+      .muted {
+        color: #a1a1aa;
+      }
+
+      .ok {
+        color: #86efac;
+        font-weight: 700;
+      }
+
+      .warn {
+        color: #fde68a;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Progress Report - Vietnamese UI Taste Sync</h1>
+      <p class="meta">Date: 2026-06-10</p>
+      <p class="meta">Scope: fix Vietnamese copy and synchronize the frontend UI with <code>skills/taste-skill/SKILL.md</code>.</p>
+
+      <section>
+        <h2>Design Direction</h2>
+        <ul>
+          <li>Design read: Vietnamese social app redesign for student/demo users.</li>
+          <li>Applied premium dark social direction from the local taste skill.</li>
+          <li>Dials: <code>DESIGN_VARIANCE 8</code>, <code>MOTION_INTENSITY 6</code>, <code>VISUAL_DENSITY 4</code>.</li>
+          <li>Theme tokens added for dark background, dark surfaces, muted text, violet accent, and gold premium highlight.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Files Created</h2>
+        <ul>
+          <li><code>FRONTEND_VI_UI_SYNC_PLAN.md</code> - implementation plan and acceptance criteria.</li>
+          <li><code>src/utils/media.ts</code> - shared media URL/base64 helper for mock and backend media.</li>
+          <li><code>docs/progress-report-2026-06-10-vietnamese-ui-taste-sync.html</code> - this report.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Files Modified</h2>
+        <ul>
+          <li><code>src/index.css</code> - added app-wide premium dark social tokens and reusable component classes.</li>
+          <li>Auth screens: <code>LoginUI</code>, <code>SignUp</code>, <code>ForgottenUI</code>, <code>RequestOTP</code>, <code>VerifyOTP</code>, <code>ChangePassword</code>, <code>SuccessMessage</code>.</li>
+          <li>Main social UI: <code>HomePageUI</code>, <code>HeaderUI</code>, <code>FormCreatePostUI</code>, <code>SocialPost</code>, <code>ProfileUI</code>.</li>
+          <li>Social workflows: <code>FriendsUI</code>, <code>UserSearchUI</code>, <code>NotificationsUI</code>, <code>NotificationDetailUI</code>, <code>MessagesUI</code>, <code>ChatUI</code>.</li>
+          <li>Post/comment UI: <code>PostContent</code>, <code>MediaPreview</code>, <code>SubPost</code>, <code>CommentInput</code>, <code>CommentList</code>, <code>Replies</code>, <code>EmojiPickerComponent</code>, <code>Avatar</code>.</li>
+          <li>Legacy/support UI: <code>VideoCall</code>, <code>SidebarUI</code>, <code>NavCreatePostUI</code>, <code>MessageUI</code>, and legacy <code>ChatForm</code> components.</li>
+          <li>Mock/service/test updates: <code>src/mocks/data.ts</code>, <code>src/services/userService.ts</code>, <code>src/services/postService.ts</code>, <code>src/controller/HandleSetInfo.ts</code>, <code>src/App.test.tsx</code>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Behavior Fixes</h2>
+        <ul>
+          <li>Fixed Vietnamese mojibake and unaccented visible copy across the frontend source scan.</li>
+          <li>Fixed <code>FriendsUI</code> default tab and direct-array suggestions rendering.</li>
+          <li>Fixed notification list/detail shape mismatch for mock/socket notifications.</li>
+          <li>Stopped notification detail from rendering <code>SocialPost</code> without required props.</li>
+          <li>Made media preview work with absolute URLs, backend-relative URLs, blobs, and base64 mock uploads.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Verification</h2>
+        <ul>
+          <li><code>rg</code> mojibake scan for common corrupted UTF-8 patterns: <span class="ok">no matches</span>.</li>
+          <li><code>npm run typecheck</code>: <span class="ok">passed</span>.</li>
+          <li><code>npm run build</code>: <span class="ok">passed</span>.</li>
+          <li><code>CI=true npm test -- --watchAll=false --runInBand --silent</code>: <span class="ok">passed</span>.</li>
+          <li>Mock dev server on <code>http://localhost:3000</code>: <span class="ok">HTTP 200</span>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Known Issues</h2>
+        <ul>
+          <li><span class="warn">CRA Browserslist warning</span>: caniuse-lite data is stale; unrelated to this UI change.</li>
+          <li><span class="warn">Test warnings</span>: existing React act deprecation and React Router v7 future-flag warnings remain.</li>
+          <li>The in-app Browser callable tool was not available in this session, so visual verification used build/test/HTTP smoke checks.</li>
+          <li>Video call is still disabled in mock mode because backend/Firebase signaling is not available.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

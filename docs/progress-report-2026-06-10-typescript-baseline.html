@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress Report - TypeScript Baseline</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f3f4f6;
+        color: #111827;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 32px 20px;
+      }
+
+      article {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 28px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 18px;
+      }
+
+      code {
+        background: #f3f4f6;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+
+      .meta {
+        color: #4b5563;
+        margin-bottom: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>Progress Report - TypeScript Baseline</h1>
+        <p class="meta">Date: 2026-06-10</p>
+
+        <h2>Summary</h2>
+        <p>
+          Added the initial TypeScript baseline for the CRA project, fixed the
+          Tailwind plugin configuration, converted the application entry files
+          to TypeScript, and replaced the default CRA test assertion with a
+          login screen smoke assertion.
+        </p>
+
+        <h2>Files Created Or Modified</h2>
+        <ul>
+          <li><code>package.json</code> - Added <code>typecheck</code> script and TypeScript dev dependencies.</li>
+          <li><code>package-lock.json</code> - Updated by npm install.</li>
+          <li><code>tailwind.config.js</code> - Merged duplicate plugin declarations.</li>
+          <li><code>tsconfig.json</code> - Added migration-friendly TypeScript configuration.</li>
+          <li><code>src/react-app-env.d.ts</code> - Added CRA TypeScript declarations.</li>
+          <li><code>src/index.tsx</code> - Converted from JS and added a root element null check.</li>
+          <li><code>src/App.tsx</code> - Converted from JS.</li>
+          <li><code>src/App.test.tsx</code> - Converted from JS and updated smoke test.</li>
+          <li><code>src/reportWebVitals.ts</code> - Converted from JS and typed the performance callback.</li>
+          <li><code>src/setupTests.ts</code> - Converted from JS.</li>
+        </ul>
+
+        <h2>Verification</h2>
+        <ul>
+          <li><code>npm run typecheck</code> passed.</li>
+          <li><code>npm run build</code> passed with existing ESLint warnings from unmigrated JS/JSX files.</li>
+          <li><code>npm test -- --watchAll=false --runInBand</code> timed out after 184 seconds without a result.</li>
+        </ul>
+
+        <h2>Known Issues And Follow-up</h2>
+        <ul>
+          <li>Existing ESLint warnings remain in JS/JSX files that have not been migrated yet.</li>
+          <li>The test runner still hangs in this environment and needs follow-up during the test phase.</li>
+          <li>Npm audit reports existing dependency vulnerabilities; no audit fix was run to avoid unrelated breaking changes.</li>
+        </ul>
+      </article>
+    </main>
+  </body>
+</html>

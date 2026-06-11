@@ -1,0 +1,158 @@
+Browserslist: browsers data (caniuse-lite) is 20 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:28160) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:28160) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+ERROR in src/App.tsx:3:31
+TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
+  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
+   [90m 2 |[39m
+  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
+   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m 6 |[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/App.tsx:3:31
+TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
+  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
+   [90m 2 |[39m
+  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
+   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m 6 |[39m[0m
+
+ERROR in src/components/ui/SignUp.tsx:184:30
+TS2554: Expected 4 arguments, but got 3.
+  [0m [90m 182 |[39m
+   [90m 183 |[39m             [33m<[39m[33mbutton[39m
+  [31m[1m>[22m[39m[90m 184 |[39m               onClick[33m=[39m{() [33m=>[39m handleSubmitSignUp(formData[33m,[39m setStep[33m,[39m setLoading)}
+   [90m     |[39m                              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 185 |[39m               className[33m=[39m[32m"app-primary-button w-full px-4 py-3 disabled:cursor-not-allowed disabled:opacity-60"[39m
+   [90m 186 |[39m               disabled[33m=[39m{loading}
+   [90m 187 |[39m               type[33m=[39m[32m"button"[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/App.tsx:3:31
+TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
+  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
+   [90m 2 |[39m
+  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
+   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
+   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m 6 |[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+
+ERROR in src/services/loginService.ts:39:5
+TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
+  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
+   [90m 38 |[39m   [36mif[39m (isMockMode) {
+  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
+   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
+   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 43 |[39m   }
+   [90m 44 |[39m
+   [90m 45 |[39m   [36mconst[39m response [33m=[39m [36mawait[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+

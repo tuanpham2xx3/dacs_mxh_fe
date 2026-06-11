@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress Report - Tailwind Cleanup And Final Verification</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f3f4f6;
+        color: #111827;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 32px 20px;
+      }
+
+      article {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 28px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 18px;
+      }
+
+      code {
+        background: #f3f4f6;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+
+      .meta {
+        color: #4b5563;
+        margin-bottom: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>Progress Report - Tailwind Cleanup And Final Verification</h1>
+        <p class="meta">Date: 2026-06-10</p>
+
+        <h2>Summary</h2>
+        <p>
+          Replaced the MUI-based profile screen with a Tailwind implementation,
+          moved remaining custom CSS behavior into Tailwind classes/config, removed
+          unused UI/CSS dependencies, updated the smoke test to avoid pulling
+          Axios/Firebase into Jest, and completed final verification.
+        </p>
+
+        <h2>Files Created Or Modified</h2>
+        <ul>
+          <li><code>src/components/ui/ProfileUI.tsx</code> - Rebuilt with Tailwind and lucide icons.</li>
+          <li><code>tailwind.config.js</code> - Limited content to TS/TSX and added animation utilities.</li>
+          <li><code>src/index.css</code> - Removed custom social post CSS import.</li>
+          <li><code>src/components/ui/postComponents/SubPost.tsx</code> - Replaced <code>sub-post</code> CSS with Tailwind classes.</li>
+          <li><code>src/components/ui/postComponents/Replies.tsx</code> - Replaced <code>reset-ml</code> CSS with Tailwind classes.</li>
+          <li><code>src/components/ui/postComponents/CommentInput.tsx</code> - Rewritten to use shared socket and safe storage helper.</li>
+          <li><code>src/App.test.tsx</code> - Added mocks for route/controller dependencies.</li>
+          <li><code>package.json</code> and <code>package-lock.json</code> - Removed unused MUI, Emotion, Material Tailwind, Heroicons, styled-components, Tailgrids, Sass/SCSS, and react-confirm-alert packages.</li>
+          <li>Deleted unused CSS files: <code>src/App.css</code>, <code>src/stylesheet/animations.css</code>, <code>src/stylesheet/socialPost.css</code>, and <code>src/styles/confirm-alert-custom.css</code>.</li>
+        </ul>
+
+        <h2>Verification</h2>
+        <ul>
+          <li><code>npm run typecheck</code> passed.</li>
+          <li><code>npm run build</code> compiled successfully.</li>
+          <li><code>CI=true npm test -- --watchAll=false --runInBand --silent</code> passed with 1 test.</li>
+          <li>Started the CRA dev server on <code>http://localhost:3000</code> and confirmed it returned HTTP 200.</li>
+          <li>Confirmed <code>src/</code> has 0 <code>.js</code>/<code>.jsx</code> files and 77 <code>.ts</code>/<code>.tsx</code> files.</li>
+          <li>Confirmed no references remain for removed MUI/CSS dependencies and old custom CSS selectors.</li>
+          <li>Confirmed no direct <code>JSON.parse(localStorage.getItem("user"))</code> patterns remain.</li>
+        </ul>
+
+        <h2>Known Issues And Follow-up</h2>
+        <ul>
+          <li>Jest passes but prints deprecation/future warnings from React Testing Library internals and React Router v6 future flags.</li>
+          <li>Npm audit still reports dependency vulnerabilities from the existing dependency tree; no audit fix was run because it can introduce unrelated breaking changes.</li>
+          <li>Several first-pass TSX components still use permissive <code>any</code> props and should be tightened incrementally.</li>
+          <li>Some UI strings were normalized to ASCII while replacing files that already had encoding corruption.</li>
+        </ul>
+      </article>
+    </main>
+  </body>
+</html>

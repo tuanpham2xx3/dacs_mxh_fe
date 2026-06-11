@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress Report - Components TypeScript</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f3f4f6;
+        color: #111827;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 32px 20px;
+      }
+
+      article {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 28px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 18px;
+      }
+
+      code {
+        background: #f3f4f6;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+
+      .meta {
+        color: #4b5563;
+        margin-bottom: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>Progress Report - Components TypeScript</h1>
+        <p class="meta">Date: 2026-06-10</p>
+
+        <h2>Summary</h2>
+        <p>
+          Migrated all remaining files under <code>src/components</code> from
+          JS/JSX to TSX, converted empty module files to TS modules, and removed
+          the ESLint warnings that appeared after the conversion. The
+          application now has no JS/JSX files remaining under <code>src/</code>.
+        </p>
+
+        <h2>Files Created Or Modified</h2>
+        <ul>
+          <li><code>src/components/**/*.tsx</code> - Renamed and adjusted component files.</li>
+          <li><code>src/interfaces/index.ts</code> - Converted empty file to an isolated TS module.</li>
+          <li><code>src/root/index.ts</code> - Converted empty file to an isolated TS module.</li>
+          <li><code>src/components/ui/SocialPost.tsx</code> - Rewritten as a TypeScript-friendly TSX component.</li>
+          <li><code>src/components/ui/UserSearchUI.tsx</code> - Rewritten with typed state and rendered suggested friends.</li>
+          <li><code>tsconfig.json</code> - Added <code>downlevelIteration</code> for Set iteration support.</li>
+        </ul>
+
+        <h2>Verification</h2>
+        <ul>
+          <li><code>npm run typecheck</code> passed.</li>
+          <li><code>npm run build</code> compiled successfully with no ESLint warnings.</li>
+          <li>Confirmed no <code>.js</code> or <code>.jsx</code> files remain under <code>src/</code>.</li>
+        </ul>
+
+        <h2>Known Issues And Follow-up</h2>
+        <ul>
+          <li>Several component props are intentionally typed as <code>any</code> for the first migration pass and should be tightened in later refactors.</li>
+          <li>Some UI text was normalized to ASCII during rewrites to avoid adding new encoding issues.</li>
+          <li>MUI is still used by the profile screen and will be addressed in the Tailwind cleanup phase.</li>
+        </ul>
+      </article>
+    </main>
+  </body>
+</html>

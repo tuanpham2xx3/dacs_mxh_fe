@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress Report - Mock Mode No Backend</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: Arial, sans-serif;
+        line-height: 1.55;
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+      }
+
+      section {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        margin-top: 16px;
+        padding: 20px;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 12px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      code {
+        background: #e2e8f0;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+
+      .meta {
+        color: #475569;
+        margin: 0;
+      }
+
+      .ok {
+        color: #166534;
+        font-weight: 700;
+      }
+
+      .warn {
+        color: #92400e;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Progress Report - Mock Mode No Backend</h1>
+      <p class="meta">Date: 2026-06-10</p>
+      <p class="meta">Scope: run the React app with mock data while backend is not available.</p>
+
+      <section>
+        <h2>Implemented</h2>
+        <ul>
+          <li>Added mock mode gate via <code>REACT_APP_USE_MOCKS=true</code>.</li>
+          <li>Added mock data and a mock socket implementation under <code>src/mocks/</code>.</li>
+          <li>Updated post, user, login, socket, and chat services to return mock data when mock mode is enabled.</li>
+          <li>Updated login and signup controllers to bypass Firebase auth in mock mode.</li>
+          <li>Updated comment modal socket usage to use the shared socket service instead of connecting directly to <code>localhost:5000</code>.</li>
+          <li>Disabled video call flow in mock mode to avoid Firebase/camera signaling during no-backend testing.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Runtime</h2>
+        <ul>
+          <li>Dev server started with <code>REACT_APP_USE_MOCKS=true</code>.</li>
+          <li>URL: <code>http://localhost:3000</code>.</li>
+          <li>HTTP smoke check: <span class="ok">200 OK</span>.</li>
+          <li>Current listener: port <code>3000</code>, owning process <code>5832</code>.</li>
+          <li>Mock login accepts any input and stores the mock user before navigating to <code>/homepage</code>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Verification</h2>
+        <ul>
+          <li><code>npm run typecheck</code>: <span class="ok">passed</span>.</li>
+          <li><code>npm run build</code>: <span class="ok">passed</span>.</li>
+          <li><code>CI=true npm test -- --watchAll=false --runInBand --silent</code>: <span class="ok">passed</span>.</li>
+          <li>Known warnings: CRA reports stale Browserslist data; tests still print existing React act and React Router future-flag warnings.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Notes</h2>
+        <ul>
+          <li>No backend service is required for feed, friends, notifications, login, signup, comments, and basic chat in mock mode.</li>
+          <li>The in-app Browser callable tool was not available in this session, so local UI verification was done through HTTP smoke check and build/test commands.</li>
+          <li>To run again later: <code>$env:REACT_APP_USE_MOCKS='true'; npm start</code>.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
