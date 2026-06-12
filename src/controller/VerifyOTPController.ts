@@ -1,6 +1,7 @@
 import FingerprintJS from "@fingerprintjs/fingerprintjs";
 import type { Dispatch, FormEvent, SetStateAction } from "react";
 import { verifyOTP } from "../services/loginService";
+import { showAppAlert } from "../utils/appDialog";
 
 type AxiosLikeError = {
   response?: {
@@ -31,7 +32,10 @@ export const HandleVerifyOtp = async (
     const response = await verifyOTP(email, otp, visitorId);
     console.log("Server response:", response);
 
-    alert(response.data.message);
+    await showAppAlert({
+      message: response.data.message,
+      variant: "success",
+    });
     if (response.status === 200) {
       setStep(3);
     }
@@ -41,7 +45,10 @@ export const HandleVerifyOtp = async (
     console.log("Error details:", error);
     console.log("Response data:", apiError.response?.data);
     console.log("Full error object:", JSON.stringify(error, null, 2));
-    alert(apiError.response?.data?.message || "Verification failed.");
+    await showAppAlert({
+      message: apiError.response?.data?.message || "Verification failed.",
+      variant: "danger",
+    });
   } finally {
     setLoading(false);
   }

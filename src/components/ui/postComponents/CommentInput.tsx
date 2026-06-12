@@ -2,6 +2,9 @@ import React, { useCallback, useState } from "react";
 import EmojiPicker from "emoji-picker-react";
 import { ImageIcon, Send, Smile, X } from "lucide-react";
 import socket from "../../../services/socket";
+import defaultAvatar from "../../../assets/imgs/avatardf.png";
+import { showAppAlert } from "../../../utils/appDialog";
+import { getImageSource } from "../../../utils/media";
 import { getStoredUser } from "../../../utils/storage";
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
@@ -31,12 +34,18 @@ function CommentInput({
 
     const validFiles = files.filter((file) => {
       if (!SUPPORTED_FORMATS.includes(file.type)) {
-        alert(`Chỉ cho phép ảnh PNG, JPEG và video MP4: ${file.name}`);
+        void showAppAlert({
+          message: `Chỉ cho phép ảnh PNG, JPEG và video MP4: ${file.name}`,
+          variant: "warning",
+        });
         return false;
       }
 
       if (file.size > MAX_FILE_SIZE) {
-        alert(`Dung lượng tệp quá lớn: ${file.name}`);
+        void showAppAlert({
+          message: `Dung lượng tệp quá lớn: ${file.name}`,
+          variant: "warning",
+        });
         return false;
       }
 
@@ -116,7 +125,7 @@ function CommentInput({
     >
       <div className="h-10 w-10 flex-shrink-0 overflow-hidden rounded-full bg-zinc-800">
         <img
-          src={storedUser?.avatar || "/placeholder.svg"}
+          src={getImageSource(storedUser?.avatar, defaultAvatar)}
           alt={storedUser?.fullName || "Người dùng"}
           className="h-full w-full object-cover"
         />

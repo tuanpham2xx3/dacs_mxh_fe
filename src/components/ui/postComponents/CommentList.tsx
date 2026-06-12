@@ -1,9 +1,10 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { ChevronDown, ChevronRight, Flag, MessageCircle, ThumbsUp } from "lucide-react";
 import socket from "../../../services/socket";
+import defaultAvatar from "../../../assets/imgs/avatardf.png";
 import { formatTimestamp } from "../../../utils/timeFormat";
 import type { MediaInput } from "../../../utils/media";
-import { getMediaSource, isVideoMedia } from "../../../utils/media";
+import { getImageSource, getMediaSource, isVideoMedia } from "../../../utils/media";
 import CommentInput from "./CommentInput";
 import Replies from "./Replies";
 
@@ -149,7 +150,7 @@ function CommentList({
             <div className="mb-2 flex items-start gap-3">
               <div className="h-9 w-9 overflow-hidden rounded-full bg-zinc-800">
                 <img
-                  src={commentUser?.avatar || "/placeholder.svg"}
+                  src={getImageSource(commentUser?.avatar, defaultAvatar)}
                   alt={commentUser?.fullName || "Người dùng"}
                   className="h-full w-full object-cover"
                 />

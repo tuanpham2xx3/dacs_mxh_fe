@@ -1,6 +1,7 @@
 import React from "react";
 import type { MediaInput } from "../../../utils/media";
 import { getMediaSource, isVideoMedia } from "../../../utils/media";
+import { ImageWithLoading, LogoLoading } from "../loading";
 
 type MediaPreviewProps = {
   mediaUrls?: MediaInput[];
@@ -16,18 +17,29 @@ function MediaPreview({ mediaUrls = [] }: MediaPreviewProps) {
         if (!src) return null;
 
         return isVideoMedia(media) ? (
-          <video
+          <div
             key={`${src}-${index}`}
-            src={src}
-            controls
-            className="h-auto w-full rounded-xl border border-white/10 object-cover"
-          />
+            className="relative overflow-hidden rounded-xl border border-white/10 bg-black/20"
+          >
+            <LogoLoading
+              label=""
+              className="pointer-events-none absolute inset-0"
+              logoClassName="h-8 w-8"
+            />
+            <video
+              src={src}
+              controls
+              className="relative z-10 h-auto w-full object-cover"
+            />
+          </div>
         ) : (
-          <img
+          <ImageWithLoading
             key={`${src}-${index}`}
             src={src}
             alt={`Nội dung đính kèm ${index + 1}`}
             className="h-auto w-full rounded-xl border border-white/10 object-cover"
+            wrapperClassName="rounded-xl"
+            loadingClassName="h-8 w-8"
           />
         );
       })}

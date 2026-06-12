@@ -8,19 +8,59 @@ import PostContent from "./PostContent";
 const SubPost = ({ postId, user, post, setShowSubPost, setCommentCount }: any) => {
   const [commentsList, setCommentsList] = useState<Comment[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadingError, setLoadingError] = useState<string | null>(null);
 
   useEffect(() => {
+    let timeoutId: number | undefined;
+
+    const handleReceiveCommentsList = (data: any) => {
+      const incomingPostId = data?.postId;
+
+      if (incomingPostId && String(incomingPostId) !== String(postId)) {
+        return;
+      }
+
+      const comments = Array.isArray(data) ? data : data?.comments;
+      setCommentsList(Array.isArray(comments) ? comments : []);
+      setLoading(false);
+      setLoadingError(null);
+
+      if (timeoutId) {
+        window.clearTimeout(timeoutId);
+      }
+    };
+
+    const handleCommentsError = (data: any) => {
+      const incomingPostId = data?.postId;
+
+      if (incomingPostId && String(incomingPostId) !== String(postId)) {
+        return;
+      }
+
+      setLoading(false);
+      setLoadingError(data?.message || "Không thể tải bình luận.");
+
+      if (timeoutId) {
+        window.clearTimeout(timeoutId);
+      }
+    };
+
+    socket.on("receiveCommentsList", handleReceiveCommentsList);
+    socket.on("commentsError", handleCommentsError);
     socket.emit("getCommentsAll", { postId });
 
-    socket.on("receiveCommentsList", (data) => {
-      if (data) {
-        setCommentsList(Array.isArray(data) ? data : data.comments);
-        setLoading(false);
-      }
-    });
+    timeoutId = window.setTimeout(() => {
+      setLoading(false);
+      setLoadingError("Không thể tải bình luận.");
+    }, 12000);
 
     return () => {
-      socket.off("receiveCommentsList");
+      if (timeoutId) {
+        window.clearTimeout(timeoutId);
+      }
+
+      socket.off("receiveCommentsList", handleReceiveCommentsList);
+      socket.off("commentsError", handleCommentsError);
     };
   }, [postId]);
 
@@ -37,7 +77,9 @@ const SubPost = ({ postId, user, post, setShowSubPost, setCommentCount }: any) =
         <div className="border-t border-white/10 p-4">
           <p className="pb-3 text-lg font-bold text-white">Bình luận</p>
 
-          {!loading ? (
+          {loadingError ? (
+            <p className="text-sm text-rose-300">{loadingError}</p>
+          ) : !loading ? (
             <div className="space-y-4">
               <CommentList
                 commentsList={commentsList}

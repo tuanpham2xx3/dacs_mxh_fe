@@ -2,8 +2,9 @@ import type { Id } from "./common";
 
 export interface ChatFileInfo {
   name: string;
-  type: string;
-  size: number;
+  type?: string | null;
+  size?: number | null;
+  url?: string;
 }
 
 export interface ChatMessage {
@@ -14,7 +15,7 @@ export interface ChatMessage {
   fileData?: string | null;
   fileInfo?: ChatFileInfo | null;
   timestamp?: number;
-  type?: "text" | "file";
+  type?: "text" | "file" | "call_event";
   isSender?: boolean;
   [key: string]: unknown;
 }

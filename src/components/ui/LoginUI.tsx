@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import Title from "../../assets/imgs/Title.png";
+import Logo from "../../assets/imgs/pqt.svg";
 import HandleLoginController, {
   HandleLoginOtpController,
 } from "../../controller/HandleLoginController";
@@ -35,13 +35,13 @@ const LoginUI = () => {
         {step === 1 && (
           <div className="grid w-full items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-              <img src={Title} alt="ITN" className="h-auto w-64 sm:w-96" />
+              <img src={Logo} alt="PQT" className="h-28 w-28 object-contain sm:h-40 sm:w-40" />
               <div className="mt-6 max-w-xl">
                 <p className="app-premium-text text-2xl font-bold leading-tight sm:text-4xl">
                   Kết nối bạn bè, chia sẻ khoảnh khắc và trò chuyện mỗi ngày.
                 </p>
                 <p className="mt-4 text-base text-zinc-400 sm:text-lg">
-                  Phiên bản frontend đang chạy với dữ liệu mock, sẵn sàng demo khi chưa có backend.
+                  Kết nối bạn bè, chia sẻ khoảnh khắc và trò chuyện mỗi ngày.
                 </p>
               </div>
             </div>
@@ -50,7 +50,7 @@ const LoginUI = () => {
               <div>
                 <h1 className="text-2xl font-bold text-white">Đăng nhập</h1>
                 <p className="mt-1 text-sm text-zinc-400">
-                  Vào tài khoản để tiếp tục sử dụng ITN.
+                  Vào tài khoản để tiếp tục sử dụng mạng xã hội.
                 </p>
               </div>
 

@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { ChevronDown, ChevronRight, Flag, MessageCircle, ThumbsUp } from "lucide-react";
+import defaultAvatar from "../../../assets/imgs/avatardf.png";
 import type { MediaInput } from "../../../utils/media";
-import { getMediaSource, isVideoMedia } from "../../../utils/media";
+import { getImageSource, getMediaSource, isVideoMedia } from "../../../utils/media";
 import CommentInput from "./CommentInput";
 
 const getReplyUser = (user: any) => (Array.isArray(user) ? user[0] : user);
@@ -58,7 +59,7 @@ const Replies = ({
             <div className="mb-2 flex items-start gap-3">
               <div className="h-8 w-8 overflow-hidden rounded-full bg-zinc-800">
                 <img
-                  src={replyUser?.avatar || "/placeholder.svg"}
+                  src={getImageSource(replyUser?.avatar, defaultAvatar)}
                   alt={replyUser?.fullName || "Người dùng"}
                   className="h-full w-full object-cover"
                 />

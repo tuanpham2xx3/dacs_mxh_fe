@@ -11,19 +11,31 @@ type VideoCallProps = {
   localStream: MediaStream | null;
   remoteStream: MediaStream | null;
   onEndCall: () => void;
+  initialVideoEnabled?: boolean;
 };
 
-const VideoCall = ({ localStream, remoteStream, onEndCall }: VideoCallProps) => {
+const VideoCall = ({
+  localStream,
+  remoteStream,
+  onEndCall,
+  initialVideoEnabled = true,
+}: VideoCallProps) => {
   const localVideoRef = useRef<HTMLVideoElement | null>(null);
   const remoteVideoRef = useRef<HTMLVideoElement | null>(null);
   const [isAudioEnabled, setIsAudioEnabled] = useState(true);
-  const [isVideoEnabled, setIsVideoEnabled] = useState(true);
+  const [isVideoEnabled, setIsVideoEnabled] = useState(initialVideoEnabled);
 
   useEffect(() => {
     if (localVideoRef.current && localStream) {
       localVideoRef.current.srcObject = localStream;
     }
-  }, [localStream]);
+
+    const videoTrack = localStream?.getVideoTracks()[0];
+    if (videoTrack) {
+      videoTrack.enabled = initialVideoEnabled;
+      setIsVideoEnabled(videoTrack.enabled);
+    }
+  }, [initialVideoEnabled, localStream]);
 
   useEffect(() => {
     if (remoteVideoRef.current && remoteStream) {
@@ -59,9 +71,14 @@ const VideoCall = ({ localStream, remoteStream, onEndCall }: VideoCallProps) => 
               muted
               className="w-full rounded-2xl bg-zinc-950"
             />
-            <div className="absolute bottom-4 left-4 rounded-full bg-black/60 px-3 py-1 text-sm text-white">
+            <div className="absolute bottom-4 left-4 z-10 rounded-full bg-black/60 px-3 py-1 text-sm text-white">
               Bạn
             </div>
+            {!isVideoEnabled && (
+              <div className="absolute inset-0 flex items-center justify-center rounded-2xl bg-zinc-950 text-sm font-semibold text-zinc-300">
+                Camera đang tắt
+              </div>
+            )}
           </div>
 
           <div className="relative">
@@ -71,7 +88,7 @@ const VideoCall = ({ localStream, remoteStream, onEndCall }: VideoCallProps) => 
               playsInline
               className="w-full rounded-2xl bg-zinc-950"
             />
-            <div className="absolute bottom-4 left-4 rounded-full bg-black/60 px-3 py-1 text-sm text-white">
+            <div className="absolute bottom-4 left-4 z-10 rounded-full bg-black/60 px-3 py-1 text-sm text-white">
               Đối phương
             </div>
           </div>

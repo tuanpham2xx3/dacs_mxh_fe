@@ -1,14 +1,23 @@
-import React, { useEffect, useState } from "react";
-import { FaBell, FaEnvelope, FaHome, FaPen, FaUserFriends } from "react-icons/fa";
-import { getPosts } from "../../services/postService";
+import React, { useCallback, useEffect, useState } from "react";
+import { FaEnvelope, FaPen } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
+import { getPosts, getUserProfileStats } from "../../services/postService";
 import socket from "../../services/socket";
-import { getFriendCount, getOnlineFriends } from "../../services/userService";
+import {
+  getFriendCount,
+  getFriendsList,
+  getOnlineFriends,
+  refreshStoredUser,
+} from "../../services/userService";
 import type { Friend, NotificationItem, PostFeedMap, User } from "../../types";
+import { getImageSource } from "../../utils/media";
+import { getProfileHandle } from "../../utils/profileHandle";
 import { getStoredUser } from "../../utils/storage";
 import ChatUI from "./ChatUI";
 import FormCreatePost from "./FormCreatePostUI";
 import FriendsUI from "./FriendsUI";
 import HeaderUI from "./HeaderUI";
+import { PostSkeleton } from "./loading";
 import MessagesUI from "./MessagesUI";
 import NotificationsUI from "./NotificationsUI";
 import SocialPost from "./SocialPost";
@@ -16,23 +25,56 @@ import UserSearchUI from "./UserSearchUI";
 
 type ActiveTab = "home" | "notifications" | "messages" | "friends";
 
-const HomePageUI = () => {
+type HomePageUIProps = {
+  initialTab?: ActiveTab;
+};
+
+const HomePageUI = ({ initialTab = "home" }: HomePageUIProps) => {
+  const navigate = useNavigate();
   const [formCreatePostVisible, setFormCreatePostVisible] = useState(false);
   const [listPosts, setListPosts] = useState<PostFeedMap>({});
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [user, setUser] = useState<User | null>(null);
   const [onlineFriends, setOnlineFriends] = useState<Friend[]>([]);
-  const [activeTab, setActiveTab] = useState<ActiveTab>("home");
+  const [friends, setFriends] = useState<Friend[]>([]);
+  const [activeTab, setActiveTab] = useState<ActiveTab>(initialTab);
   const [selectedChat, setSelectedChat] = useState<any>(null);
   const [friendCount, setFriendCount] = useState(0);
+  const [profileStats, setProfileStats] = useState({
+    photoCount: 0,
+    likeCount: 0,
+  });
   const [idUser] = useState(getStoredUser()?.idUser || "");
   const [listNotification, setListNotification] = useState<NotificationItem[]>([]);
 
+  const normalizeNotification = (notification: any): NotificationItem => {
+    if (notification && typeof notification === "object" && "recipientId" in notification) {
+      return notification as NotificationItem;
+    }
+
+    if (notification?.data && typeof notification.data === "object") {
+      if ("recipientId" in notification.data) {
+        return notification.data as NotificationItem;
+      }
+    }
+
+    return notification as NotificationItem;
+  };
+
+  const getNotificationRecipientId = (notification: NotificationItem) => {
+    const data = notification.data as { recipientId?: unknown } | undefined;
+
+    return notification.recipientId || notification.originPostIdUser || data?.recipientId;
+  };
+
   useEffect(() => {
     const handleNewNotification = (notification: NotificationItem) => {
-      if (notification.originPostIdUser === idUser) {
-        setListNotification((prevNotifications) => [notification, ...prevNotifications]);
+      const normalized = normalizeNotification(notification);
+      const recipientId = getNotificationRecipientId(normalized);
+
+      if (!recipientId || String(recipientId) === String(idUser)) {
+        setListNotification((prevNotifications) => [normalized, ...prevNotifications]);
       }
     };
 
@@ -41,7 +83,11 @@ const HomePageUI = () => {
     }: {
       notifications: NotificationItem[];
     }) => {
-      setListNotification(Array.isArray(notifications) ? notifications : []);
+      setListNotification(
+        Array.isArray(notifications)
+          ? notifications.map((item) => normalizeNotification(item))
+          : []
+      );
     };
 
     socket.on("notification", handleNewNotification);
@@ -54,7 +100,18 @@ const HomePageUI = () => {
   }, [idUser]);
 
   useEffect(() => {
+    let isMounted = true;
+
     setUser(getStoredUser());
+    refreshStoredUser().then((freshUser) => {
+      if (isMounted && freshUser) {
+        setUser(freshUser);
+      }
+    });
+
+    return () => {
+      isMounted = false;
+    };
   }, []);
 
   useEffect(() => {
@@ -63,7 +120,11 @@ const HomePageUI = () => {
     }
   }, [activeTab, idUser]);
 
-  const loadPosts = async () => {
+  useEffect(() => {
+    setActiveTab(initialTab);
+  }, [initialTab]);
+
+  const loadPosts = useCallback(async () => {
     try {
       setIsLoading(true);
       setError(null);
@@ -75,21 +136,32 @@ const HomePageUI = () => {
     } finally {
       setIsLoading(false);
     }
-  };
+  }, []);
 
-  const loadUserData = async () => {
+  const loadUserData = useCallback(async () => {
+    if (!user?.idUser) return;
+
     try {
-      const [onlineFriendsData, friendCountData] = await Promise.all([
+      const [
+        onlineFriendsData,
+        friendCountData,
+        friendsData,
+        profileStatsData,
+      ] = await Promise.all([
         getOnlineFriends(),
         getFriendCount(),
+        getFriendsList(user.idUser),
+        getUserProfileStats(user.idUser),
       ]);
 
       setOnlineFriends(onlineFriendsData);
+      setFriends(friendsData);
       setFriendCount(friendCountData.count || 0);
+      setProfileStats(profileStatsData);
     } catch (error) {
       console.error("Lỗi khi tải dữ liệu người dùng:", error);
     }
-  };
+  }, [user?.idUser]);
 
   useEffect(() => {
     if (!user) return undefined;
@@ -131,14 +203,7 @@ const HomePageUI = () => {
     return () => {
       socket.off("receiveNewPost", handleReceiveNewPost);
     };
-  }, [user]);
-
-  const navItems = [
-    { id: "home" as const, label: "Trang chủ", icon: FaHome },
-    { id: "notifications" as const, label: "Thông báo", icon: FaBell },
-    { id: "messages" as const, label: "Tin nhắn", icon: FaEnvelope },
-    { id: "friends" as const, label: "Kết bạn", icon: FaUserFriends },
-  ];
+  }, [loadPosts, loadUserData, user]);
 
   const renderLeftPanel = () => {
     if (!user) {
@@ -148,9 +213,16 @@ const HomePageUI = () => {
     return (
       <div className="space-y-4">
         <section className="app-card p-4">
-          <div className="mb-4 flex items-center gap-4">
+          <button
+            className="mb-4 flex w-full items-center gap-4 text-left"
+            onClick={() => user.idUser && navigate(`/profile/${user.idUser}`)}
+            type="button"
+          >
             <img
-              src={user.avatar || `https://api.dicebear.com/6.x/avataaars/svg?seed=${user.username}`}
+              src={getImageSource(
+                user.avatar,
+                `https://api.dicebear.com/6.x/avataaars/svg?seed=${user.username || user.idUser}`
+              )}
               alt={user.fullName || "Người dùng"}
               className="h-16 w-16 rounded-2xl object-cover ring-2 ring-violet-400/40"
             />
@@ -158,57 +230,119 @@ const HomePageUI = () => {
               <h2 className="truncate text-lg font-bold text-white">
                 {user.fullName || "Đang tải..."}
               </h2>
-              <p className="text-sm text-zinc-500">@{user.username || "profile"}</p>
+              <p className="text-sm text-zinc-500">@{getProfileHandle(user)}</p>
             </div>
-          </div>
+          </button>
           <div className="grid grid-cols-3 gap-3 text-center">
-            <div className="app-card-soft p-3">
+            <div className="app-card-soft bg-transparent p-3 shadow-none">
               <div className="font-bold text-white">{friendCount || 0}</div>
               <div className="text-xs text-zinc-500">Bạn bè</div>
             </div>
-            <div className="app-card-soft p-3">
-              <div className="font-bold text-white">{user.photos || 0}</div>
+            <div className="app-card-soft bg-transparent p-3 shadow-none">
+              <div className="font-bold text-white">
+                {profileStats.photoCount || user.photoCount || user.photos || 0}
+              </div>
               <div className="text-xs text-zinc-500">Ảnh</div>
             </div>
-            <div className="app-card-soft p-3">
-              <div className="font-bold text-white">{user.likes || 0}</div>
+            <div className="app-card-soft bg-transparent p-3 shadow-none">
+              <div className="font-bold text-white">
+                {profileStats.likeCount || user.likeCount || user.likes || 0}
+              </div>
               <div className="text-xs text-zinc-500">Thích</div>
             </div>
           </div>
         </section>
 
-        <section className="app-card p-4">
-          <button
-            onClick={() => setFormCreatePostVisible(true)}
-            className="app-primary-button flex w-full items-center justify-center gap-3 px-4 py-3"
-            type="button"
-          >
-            <FaPen className="text-lg" />
-            <span>Tạo bài viết mới</span>
-          </button>
-        </section>
+        {activeTab === "home" && (
+          <section className="app-card p-4">
+            <button
+              onClick={() => setFormCreatePostVisible(true)}
+              className="app-primary-button flex w-full items-center justify-center gap-3 px-4 py-3"
+              type="button"
+            >
+              <FaPen className="text-lg" />
+              <span>Tạo bài viết mới</span>
+            </button>
+          </section>
+        )}
 
-        <section className="app-card p-3">
-          <nav className="space-y-2">
-            {navItems.map((item) => {
-              const Icon = item.icon;
-              return (
-                <button
-                  key={item.id}
-                  onClick={() => setActiveTab(item.id)}
-                  className={`flex w-full items-center gap-3 rounded-xl p-3 transition-colors ${
-                    activeTab === item.id ? "app-tab-active" : "app-tab"
-                  }`}
-                  type="button"
-                >
-                  <Icon className="text-lg text-violet-300" />
-                  <span className="font-semibold">{item.label}</span>
-                </button>
-              );
-            })}
-          </nav>
-        </section>
       </div>
+    );
+  };
+
+  const buildFriendChat = (friend: Friend) => {
+    const friendId = friend.idUser || friend.id;
+
+    return {
+      id: friendId,
+      user: friend.fullName || friend.name || "Người dùng",
+      avatar: getImageSource(
+        friend.avatar,
+        `https://api.dicebear.com/6.x/avataaars/svg?seed=${friendId || "friend"}`
+      ),
+      lastMessage: "Nhấn để bắt đầu trò chuyện",
+      time: "",
+      unread: 0,
+      online: onlineFriends.some(
+        (onlineFriend) => String(onlineFriend.idUser || onlineFriend.id) === String(friendId)
+      ),
+    };
+  };
+
+  const renderMessageFriendRow = () => {
+    if (friends.length === 0) {
+      return (
+        <section className="app-card p-4 text-sm text-zinc-500">
+          Chưa có bạn bè để nhắn tin.
+        </section>
+      );
+    }
+
+    return (
+      <section className="app-card p-4">
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <h2 className="text-base font-bold text-white">Bạn bè</h2>
+          <span className="text-xs text-zinc-500">{friends.length} người</span>
+        </div>
+        <div className="flex gap-3 overflow-x-auto pb-1">
+          {friends.map((friend) => {
+            const chat = buildFriendChat(friend);
+            const isSelected = String(selectedChat?.id || "") === String(chat.id || "");
+
+            return (
+              <button
+                key={chat.id}
+                className={`w-24 shrink-0 rounded-xl border p-3 text-center transition ${
+                  isSelected
+                    ? "border-violet-400 bg-violet-500/15"
+                    : "border-white/10 bg-white/[0.03] hover:bg-white/[0.06]"
+                }`}
+                onClick={() => setSelectedChat(chat)}
+                type="button"
+              >
+                <div className="relative mx-auto h-12 w-12">
+                  <img
+                    src={chat.avatar}
+                    alt={chat.user}
+                    className="h-12 w-12 rounded-full object-cover"
+                  />
+                  <span
+                    className={`absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-zinc-950 ${
+                      chat.online ? "bg-green-500" : "bg-zinc-500"
+                    }`}
+                  />
+                </div>
+                <div className="mt-2 truncate text-xs font-semibold text-white">
+                  {chat.user}
+                </div>
+                <div className={`mt-1 text-[11px] ${chat.online ? "text-green-400" : "text-zinc-500"}`}>
+                  {chat.online ? "Online" : "Offline"}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </section>
     );
   };
 
@@ -228,9 +362,7 @@ const HomePageUI = () => {
               />
             )}
             {isLoading ? (
-              <div className="app-card p-6 text-center text-zinc-400">
-                Đang tải bài viết...
-              </div>
+              <PostSkeleton count={3} />
             ) : error ? (
               <div className="app-card p-6 text-center text-rose-300">{error}</div>
             ) : Object.keys(listPosts).length === 0 ? (
@@ -260,14 +392,21 @@ const HomePageUI = () => {
       case "notifications":
         return <NotificationsUI user={user} data={listNotification} />;
       case "messages":
-        return selectedChat ? (
-          <ChatUI chat={selectedChat} onBack={() => setSelectedChat(null)} user={user} />
+        return (
+          <div className="space-y-4">
+            {renderMessageFriendRow()}
+            {selectedChat ? (
+          <div className="h-[calc(100dvh-14rem)] min-h-[440px] max-h-[calc(100dvh-14rem)]">
+            <ChatUI chat={selectedChat} onBack={() => setSelectedChat(null)} user={user} />
+          </div>
         ) : (
-          <div className="app-card flex min-h-[320px] items-center justify-center p-6 text-zinc-400">
+          <div className="app-card flex h-[calc(100dvh-14rem)] min-h-[420px] items-center justify-center p-6 text-zinc-400">
             <div className="text-center">
               <FaEnvelope className="mx-auto mb-3 text-4xl text-violet-300" />
               <p>Chọn một cuộc trò chuyện để bắt đầu.</p>
             </div>
+          </div>
+            )}
           </div>
         );
       case "friends":
@@ -285,15 +424,28 @@ const HomePageUI = () => {
     );
   }
 
+  const hideMobileLeftPanel = activeTab === "messages" || activeTab === "friends";
+
   return (
     <div className="app-page min-h-[100dvh]">
-      <HeaderUI />
-      <main className="mx-auto grid max-w-7xl grid-cols-12 gap-4 px-4 pb-8 pt-20">
-        <aside className="col-span-12 lg:col-span-3">{renderLeftPanel()}</aside>
+      <HeaderUI
+        showShortcuts
+        activeShortcut={activeTab === "home" ? null : activeTab}
+      />
+      <main className="mx-auto grid max-w-7xl grid-cols-12 items-start gap-4 px-4 pb-8 pt-20">
+        <aside
+          className={`home-sidebar col-span-12 lg:sticky lg:top-20 lg:col-span-3 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:pr-1 ${
+            hideMobileLeftPanel ? "hidden lg:block" : ""
+          }`}
+        >
+          {renderLeftPanel()}
+        </aside>
 
-        <section className="col-span-12 lg:col-span-6">{renderMainContent()}</section>
+        <section className="col-span-12 min-h-[calc(100dvh-6rem)] min-w-0 lg:col-span-6">
+          {renderMainContent()}
+        </section>
 
-        <aside className="hidden lg:col-span-3 lg:block">
+        <aside className="hidden lg:sticky lg:top-20 lg:col-span-3 lg:block lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:pr-1">
           {activeTab === "messages" ? (
             <MessagesUI
               showInRightPanel
@@ -313,13 +465,18 @@ const HomePageUI = () => {
                   </div>
                 ) : (
                   onlineFriends.map((friend) => (
-                    <div key={friend.id || friend.idUser} className="flex items-center gap-3">
+                    <button
+                      key={friend.id || friend.idUser}
+                      className="flex w-full items-center gap-3 text-left"
+                      onClick={() => friend.idUser && navigate(`/profile/${friend.idUser}`)}
+                      type="button"
+                    >
                       <div className="relative">
                         <img
-                          src={
-                            friend.avatar ||
-                            `https://api.dicebear.com/6.x/avataaars/svg?seed=${friend.username}`
-                          }
+                          src={getImageSource(
+                            friend.avatar,
+                            `https://api.dicebear.com/6.x/avataaars/svg?seed=${friend.username || friend.idUser}`
+                          )}
                           alt={friend.name || friend.fullName || "Bạn bè"}
                           className="h-10 w-10 rounded-full object-cover"
                         />
@@ -328,7 +485,7 @@ const HomePageUI = () => {
                       <div className="font-medium text-zinc-200">
                         {friend.name || friend.fullName}
                       </div>
-                    </div>
+                    </button>
                   ))
                 )}
               </div>

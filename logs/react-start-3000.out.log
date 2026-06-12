@@ -17,33 +17,877 @@ To create a production build, use npm run build.
 webpack compiled [1m[32msuccessfully[39m[22m
 No issues found.
 Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 59:7:  'buildProfileDraft' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  Line 89:7:  'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 59:7:  'buildProfileDraft' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  Line 89:7:  'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 59:7:    'buildProfileDraft' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 143:21:  'setSaveError' is assigned a value but never used              @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:21:  'setBaseDraft' is assigned a value but never used              @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 59:7:    'buildProfileDraft' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 143:21:  'setSaveError' is assigned a value but never used              @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:21:  'setBaseDraft' is assigned a value but never used              @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 89:7:    'pickChangedProfileFields' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:10:  'saveError' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+  Line 147:10:  'baseDraft' is assigned a value but never used                 @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 143:10:  'saveError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
 Failed to compile.
 
-Module not found: Error: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'
-[1m[31mERROR[39m[22m in [1m./src/App.tsx[39m[22m [1m[32m5:0-66[39m[22m
-[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'[39m[22m
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 499:10:  'ThemeToggle' is not defined  react/jsx-no-undef
 
-webpack compiled with [1m[31m1 error[39m[22m
+Search for the keywords to learn more about each error.
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 34:8:  'HeaderUI' is defined but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 499:10:  'ThemeToggle' is not defined  react/jsx-no-undef
+
+Search for the keywords to learn more about each [1m[31merror[39m[22m[1m.[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
 Files successfully emitted, waiting for typecheck results...
 Issues checking in progress...
 Compiling...
 Failed to compile.
 
-Module not found: Error: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'
-[1m[31mERROR[39m[22m in [1m./src/App.tsx[39m[22m [1m[32m5:0-66[39m[22m
-[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'[39m[22m
+[eslint] 
+src\components\ui\ProfileUI.tsx
+Syntax error: Unexpected token. Did you mean `{'}'}` or `&rbrace;`? (784:undefined)
+[1m[31mERROR[39m[22m in [1m./src/components/ui/ProfileUI.tsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src\components\ui\ProfileUI.tsx: Unterminated JSX contents. (782:11)
 
-webpack compiled with [1m[31m1 error[39m[22m
+[0m [90m 780 |[39m         [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m 781 |[39m       )}
+[31m[1m>[22m[39m[90m 782 |[39m     [33m<[39m[33m/[39m[33mmain[39m[33m>[39m
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 783 |[39m   )[33m;[39m
+ [90m 784 |[39m }[33m;[39m
+ [90m 785 |[39m[0m
+    at constructor (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:359:19)
+    at TypeScriptParserMixin.raise (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3266:19)
+    at TypeScriptParserMixin.jsxReadToken (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6502:20)
+    at TypeScriptParserMixin.getTokenFromCode (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6828:12)
+    at TypeScriptParserMixin.getTokenFromCode (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9640:11)
+    at TypeScriptParserMixin.nextToken (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:2449:10)
+    at TypeScriptParserMixin.next (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:2362:10)
+    at TypeScriptParserMixin.eat (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:2366:12)
+    at TypeScriptParserMixin.expect (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3595:15)
+    at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6734:10)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6749:37)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6752:32)
+    at TypeScriptParserMixin.jsxParseElement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6803:17)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6813:19)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:39
+    at TypeScriptParserMixin.tryParse (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3604:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:18)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11951:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11210:28)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10863:23)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6818:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9438:20)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10333:23)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11946:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:17)
+    at TypeScriptParserMixin.parseReturnStatement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12636:28)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12288:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9163:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12257:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12237:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12810:61)
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 784:  Parsing [1m[31merror[39m[22m[1m: [1m[31mUnexpected[39m[22m[1m token. [1m[32mDid you mean `{'}'}` or `&rbrace;`?[39m[22m[1m
+
+[39m[22m
+
+webpack compiled with [1m[31m2 errors[39m[22m
 Files successfully emitted, waiting for typecheck results...
 Issues checking in progress...
 Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
 Failed to compile.
 
-Module not found: Error: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'
-[1m[31mERROR[39m[22m in [1m./src/App.tsx[39m[22m [1m[32m5:0-66[39m[22m
-[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './components/ui/ActivateAccountUI' in 'C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src'[39m[22m
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 86:27:  Unexpected use of 'location'  no-restricted-globals
+  Line 95:16:  Unexpected use of 'location'  no-restricted-globals
+  Line 97:7:   Unexpected use of 'location'  no-restricted-globals
+  Line 97:26:  Unexpected use of 'location'  no-restricted-globals
 
-webpack compiled with [1m[31m1 error[39m[22m
+Search for the keywords to learn more about each error.
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 97:6:  React Hook useEffect has unnecessary dependencies: 'location.pathname' and 'location.state'. Either exclude them or remove the dependency array. Outer scope values like 'location.pathname' aren't valid dependencies because mutating them doesn't re-render the component  react-hooks/exhaustive-deps
+
+[39m[22m
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 86:27:  [1m[31mUnexpected[39m[22m[1m use of 'location'  no-restricted-globals
+  Line 95:16:  [1m[31mUnexpected[39m[22m[1m use of 'location'  no-restricted-globals
+  Line 97:7:   [1m[31mUnexpected[39m[22m[1m use of 'location'  no-restricted-globals
+  Line 97:26:  [1m[31mUnexpected[39m[22m[1m use of 'location'  no-restricted-globals
+
+Search for the keywords to learn more about each [1m[31merror[39m[22m[1m.[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 8:3:    'getFriendsList' is defined but never used       @typescript-eslint/no-unused-vars
+  Line 39:10:  'friends' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 39:19:  'setFriends' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 8:3:    'getFriendsList' is defined but never used       @typescript-eslint/no-unused-vars
+  Line 39:10:  'friends' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 39:19:  'setFriends' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 39:10:  'friends' is assigned a value but never used                                                                     @typescript-eslint/no-unused-vars
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 39:10:  'friends' is assigned a value but never used                                                                     @typescript-eslint/no-unused-vars
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  Line 247:9:  'renderMessageFriendRow' is assigned a value but never used                                                      @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  Line 247:9:  'renderMessageFriendRow' is assigned a value but never used                                                      @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Failed to compile.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+Syntax error: '}' expected (366:9)
+[1m[31mERROR[39m[22m in [1m./src/components/ui/HomePageUI.tsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src\components\ui\HomePageUI.tsx: Unexpected token, expected "}" (366:9)
+
+[0m [90m 364 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m 365 |[39m           [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+[31m[1m>[22m[39m[90m 366 |[39m         )[33m;[39m
+ [90m     |[39m          [31m[1m^[22m[39m
+ [90m 367 |[39m       [36mcase[39m [32m"friends"[39m[33m:[39m
+ [90m 368 |[39m         [36mreturn[39m [33m<[39m[33mFriendsUI[39m user[33m=[39m{user} [33m/[39m[33m>[39m[33m;[39m
+ [90m 369 |[39m       [36mdefault[39m[33m:[39m[0m
+    at constructor (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:359:19)
+    at TypeScriptParserMixin.raise (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3266:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3286:16)
+    at TypeScriptParserMixin.expect (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3596:12)
+    at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6691:10)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6765:36)
+    at TypeScriptParserMixin.jsxParseElement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6803:17)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6813:19)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:39
+    at TypeScriptParserMixin.tryParse (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3604:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:18)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11951:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11210:28)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10863:23)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6818:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9438:20)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10333:23)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11946:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:17)
+    at TypeScriptParserMixin.parseReturnStatement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12636:28)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12288:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9163:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12257:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12237:17)
+    at TypeScriptParserMixin.parseSwitchStatement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12668:36)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12290:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9163:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12257:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12237:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12810:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12803:10)
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 366:9:  Parsing [1m[31merror[39m[22m[1m: '}' expected
+
+[39m[22m
+
+webpack compiled with [1m[31m2 errors[39m[22m
+Compiling...
+Failed to compile.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+Syntax error: '}' expected (366:9)
+[1m[31mERROR[39m[22m in [1m./src/components/ui/HomePageUI.tsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\src\components\ui\HomePageUI.tsx: Unexpected token, expected "}" (366:9)
+
+[0m [90m 364 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m 365 |[39m           [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+[31m[1m>[22m[39m[90m 366 |[39m         )[33m;[39m
+ [90m     |[39m          [31m[1m^[22m[39m
+ [90m 367 |[39m       [36mcase[39m [32m"friends"[39m[33m:[39m
+ [90m 368 |[39m         [36mreturn[39m [33m<[39m[33mFriendsUI[39m user[33m=[39m{user} [33m/[39m[33m>[39m[33m;[39m
+ [90m 369 |[39m       [36mdefault[39m[33m:[39m[0m
+    at constructor (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:359:19)
+    at TypeScriptParserMixin.raise (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3266:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3286:16)
+    at TypeScriptParserMixin.expect (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3596:12)
+    at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6691:10)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6765:36)
+    at TypeScriptParserMixin.jsxParseElement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6803:17)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6813:19)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:39
+    at TypeScriptParserMixin.tryParse (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:3604:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9427:18)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11951:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10349:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11210:28)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10863:23)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:6818:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10615:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10600:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10580:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9489:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10434:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10439:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10416:23)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10379:21)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9438:20)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10333:23)
+    at C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:11946:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:10329:17)
+    at TypeScriptParserMixin.parseReturnStatement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12636:28)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12288:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9163:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12257:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12237:17)
+    at TypeScriptParserMixin.parseSwitchStatement (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12668:36)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12290:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:9163:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12257:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12237:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12810:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\phamt\Downloads\doancs1\DACS2\DACS2\node_modules\@babel\parser\lib\index.js:12803:10)
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 366:9:  Parsing [1m[31merror[39m[22m[1m: '}' expected
+
+[39m[22m
+
+webpack compiled with [1m[31m2 errors[39m[22m
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 167:6:  React Hook useEffect has a missing dependency: 'loadUserData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 112:7:  'mergePostFeedMaps' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 112:7:  'mergePostFeedMaps' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 153:10:  'sharedPosts' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 153:10:  'sharedPosts' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 4:20:  'getUserProfileStats' is defined but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 4:20:  'getUserProfileStats' is defined but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 4:20:   'getUserProfileStats' is defined but never used       @typescript-eslint/no-unused-vars
+  Line 43:10:  'profileStats' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 43:24:  'setProfileStats' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 4:20:   'getUserProfileStats' is defined but never used       @typescript-eslint/no-unused-vars
+  Line 43:10:  'profileStats' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 43:24:  'setProfileStats' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 43:10:  'profileStats' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\HomePageUI.tsx
+  Line 43:10:  'profileStats' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 19:3:  'getUserProfileStats' is defined but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\ProfileUI.tsx
+  Line 19:3:  'getUserProfileStats' is defined but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
 Compiling...
 Compiled successfully!
 webpack compiled [1m[32msuccessfully[39m[22m
@@ -54,8 +898,272 @@ Compiling...
 Compiled successfully!
 webpack compiled [1m[32msuccessfully[39m[22m
 Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 22:5:  Duplicate case label  no-duplicate-case
+  Line 27:5:  Duplicate case label  no-duplicate-case
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 22:5:  [1m[31mDuplicate[39m[22m[1m case label  no-[1m[31mduplicate[39m[22m[1m-case
+  Line 27:5:  [1m[31mDuplicate[39m[22m[1m case label  no-[1m[31mduplicate[39m[22m[1m-case
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Compiling...
 Compiled successfully!
 webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 88:7:  'getNotificationTime' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 91:7:  'getNotificationMessage' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 88:7:  'getNotificationTime' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  Line 91:7:  'getNotificationMessage' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 91:7:  'getNotificationMessage' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\NotificationsUI.tsx
+  Line 91:7:  'getNotificationMessage' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\postComponents\PostContent.tsx
+  Line 40:9:  'originalPostId' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\postComponents\PostContent.tsx
+  Line 40:9:  'originalPostId' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:  'Copy' is defined but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:  'Copy' is defined but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 142:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 142:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                         @typescript-eslint/no-unused-vars
+  Line 50:9:   'canShareInternally' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used      @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                         @typescript-eslint/no-unused-vars
+  Line 50:9:   'canShareInternally' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used      @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled with warnings.
+
+[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+[1m[33mWARNING[39m[22m in [1m[eslint] 
+src\components\ui\SocialPost.tsx
+  Line 2:10:   'Copy' is defined but never used                     @typescript-eslint/no-unused-vars
+  Line 143:9:  'handleCopyLink' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+[39m[22m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+No issues found.
 Compiling...
 Compiled successfully!
 webpack compiled [1m[32msuccessfully[39m[22m

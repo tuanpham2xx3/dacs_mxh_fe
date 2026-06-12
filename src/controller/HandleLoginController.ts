@@ -5,6 +5,7 @@ import { isMockMode } from "../mocks/config";
 import { mockUser } from "../mocks/data";
 import { login, verifyOTP } from "../services/loginService";
 import type { LoginFormData, LoginResponseData } from "../types";
+import { showAppAlert } from "../utils/appDialog";
 import { setStoredToken, setStoredUser } from "../utils/storage";
 
 type ApiLikeError = {
@@ -81,14 +82,19 @@ const HandleLoginController = async (
   }
 
   if (!isValidEmail(email)) {
-    alert("Vui lòng nhập email hợp lệ.");
+    await showAppAlert({
+      message: "Vui lòng nhập email hợp lệ.",
+      variant: "warning",
+    });
     return;
   }
 
   if (!isValidPassword(password)) {
-    alert(
-      "Mật khẩu cần tối thiểu 8 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt."
-    );
+    await showAppAlert({
+      message:
+        "Mật khẩu cần tối thiểu 8 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt.",
+      variant: "warning",
+    });
     return;
   }
 
@@ -110,14 +116,23 @@ const HandleLoginController = async (
     }
 
     if (!storeAuthenticatedSession(data)) {
-      alert("Phản hồi đăng nhập thiếu thông tin phiên. Vui lòng thử lại.");
+      await showAppAlert({
+        message: "Phản hồi đăng nhập thiếu thông tin phiên. Vui lòng thử lại.",
+        variant: "danger",
+      });
       return;
     }
 
     navigate("/homepage");
   } catch (error) {
     console.error("Login failed:", error);
-    alert(getErrorMessage(error, "Đăng nhập thất bại. Vui lòng kiểm tra email và mật khẩu."));
+    await showAppAlert({
+      message: getErrorMessage(
+        error,
+        "Đăng nhập thất bại. Vui lòng kiểm tra email và mật khẩu."
+      ),
+      variant: "danger",
+    });
   } finally {
     setLoading(false);
   }
@@ -135,7 +150,10 @@ export const HandleLoginOtpController = async (
   const { email, password, otp = "" } = formData;
 
   if (!/^\d{6}$/.test(otp)) {
-    alert("Mã OTP phải gồm 6 chữ số.");
+    await showAppAlert({
+      message: "Mã OTP phải gồm 6 chữ số.",
+      variant: "warning",
+    });
     return;
   }
 
@@ -153,14 +171,20 @@ export const HandleLoginOtpController = async (
     }
 
     if (data.requires2FA || !storeAuthenticatedSession(data)) {
-      alert("Không thể hoàn tất đăng nhập sau xác minh OTP. Vui lòng thử lại.");
+      await showAppAlert({
+        message: "Không thể hoàn tất đăng nhập sau xác minh OTP. Vui lòng thử lại.",
+        variant: "danger",
+      });
       return;
     }
 
     setStep(3);
   } catch (error) {
     console.error("Login OTP verification failed:", error);
-    alert(getErrorMessage(error, "Xác minh OTP thất bại."));
+    await showAppAlert({
+      message: getErrorMessage(error, "Xác minh OTP thất bại."),
+      variant: "danger",
+    });
   } finally {
     setLoading(false);
   }

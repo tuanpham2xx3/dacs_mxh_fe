@@ -26,6 +26,36 @@ export const getMediaSource = (media: MediaInput): string => {
   return source ? `${API_BASE_URL}${source}` : "";
 };
 
+export const getImageSource = (
+  value?: string | null,
+  fallback = ""
+): string => {
+  const source = String(value || "").trim();
+
+  if (!source) {
+    return fallback;
+  }
+
+  if (/^https?:\/\/(?:www\.)?pinterest\.[^/]+\/pin\//i.test(source)) {
+    return fallback;
+  }
+
+  if (
+    source.startsWith("data:") ||
+    source.startsWith("blob:") ||
+    source.startsWith("http://") ||
+    source.startsWith("https://")
+  ) {
+    return source;
+  }
+
+  if (source.startsWith("/images/")) {
+    return `${API_BASE_URL}${source}`;
+  }
+
+  return source.startsWith("/") ? source : fallback;
+};
+
 export const isVideoMedia = (media: MediaInput): boolean => {
   if (typeof media !== "string" && media.type) {
     return media.type.startsWith("video/");

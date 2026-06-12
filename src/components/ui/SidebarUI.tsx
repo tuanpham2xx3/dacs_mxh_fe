@@ -9,7 +9,9 @@ import {
   FaVideo,
 } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import defaultAvatar from "../../assets/imgs/avatardf.png";
 import type { User } from "../../types";
+import { getImageSource } from "../../utils/media";
 import { getStoredUser } from "../../utils/storage";
 
 const menuItems = [
@@ -42,7 +44,7 @@ const Sidebar = () => {
         type="button"
       >
         <img
-          src={user.avatar}
+          src={getImageSource(user.avatar, defaultAvatar)}
           alt={user.fullName || "Ảnh đại diện"}
           className="h-10 w-10 rounded-full object-cover"
         />

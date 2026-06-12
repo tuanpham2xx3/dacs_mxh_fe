@@ -7,7 +7,27 @@ import {
 } from "../mocks/data";
 import axiosAPI from "./configAxios";
 import type { Friend, FriendCount, FriendRequest, Id, User } from "../types";
-import { getStoredUser } from "../utils/storage";
+import { clearAuthStorage, getStoredUser, setStoredUser } from "../utils/storage";
+
+export type UpdateProfilePayload = Partial<
+  Pick<
+    User,
+    | "fullName"
+    | "nickname"
+    | "birthday"
+    | "avatar"
+    | "background"
+    | "residence"
+    | "education"
+    | "workplace"
+    | "website"
+    | "bio"
+    | "gender"
+    | "introVisibility"
+    | "friendsVisibility"
+    | "photosVisibility"
+  >
+>;
 
 const getResponseData = <T>(response: unknown, fallback: T): T => {
   if (response && typeof response === "object" && "data" in response) {
@@ -17,13 +37,20 @@ const getResponseData = <T>(response: unknown, fallback: T): T => {
   return (response ?? fallback) as T;
 };
 
-export const getUserProfile = async (): Promise<User | null> => {
+export const getUserProfile = async (userId?: Id): Promise<User | null> => {
   if (isMockMode) {
     return mockUser;
   }
 
   try {
-    const response = await axiosAPI.get("/api/users/profile");
+    const currentUser = getStoredUser();
+    const profileUserId = userId || currentUser?.idUser;
+
+    if (!profileUserId) return null;
+
+    const response = await axiosAPI.get(`/api/users/${profileUserId}/profile`, {
+      params: currentUser?.idUser ? { viewerId: currentUser.idUser } : undefined,
+    });
     return getResponseData<User | null>(response, null);
   } catch (error) {
     console.error("Lỗi khi lấy thông tin người dùng:", error);
@@ -31,13 +58,84 @@ export const getUserProfile = async (): Promise<User | null> => {
   }
 };
 
-export const getOnlineFriends = async (): Promise<Friend[]> => {
+export const getCurrentUser = async (): Promise<User | null> => {
+  if (isMockMode) {
+    return mockUser;
+  }
+
+  try {
+    const response = await axiosAPI.get("/v1/auth/me");
+    return getResponseData<User | null>(response, null);
+  } catch (error) {
+    console.error("Lỗi khi lấy phiên người dùng hiện tại:", error);
+    return null;
+  }
+};
+
+export const refreshStoredUser = async (): Promise<User | null> => {
+  const currentUser = await getCurrentUser();
+
+  if (!currentUser?.idUser) {
+    clearAuthStorage();
+    return null;
+  }
+
+  setStoredUser({
+    ...getStoredUser(),
+    ...currentUser,
+  });
+
+  return currentUser;
+};
+
+export const updateMyProfile = async (
+  payload: UpdateProfilePayload
+): Promise<User | null> => {
+  const cleanedPayload = Object.fromEntries(
+    Object.entries(payload).filter(([, value]) => value !== undefined && value !== null)
+  ) as UpdateProfilePayload;
+
+  if (isMockMode) {
+    return {
+      ...mockUser,
+      ...cleanedPayload,
+    };
+  }
+
+  const response = await axiosAPI.patch("/api/users/me/profile", cleanedPayload);
+  return getResponseData<User | null>(response, null);
+};
+
+export const uploadProfileMedia = async (file: File): Promise<string | null> => {
+  if (isMockMode) {
+    return URL.createObjectURL(file);
+  }
+
+  const formData = new FormData();
+  formData.append("media", file);
+
+  const response = await axiosAPI.post("/api/uploads", formData, {
+    headers: {
+      "Content-Type": "multipart/form-data",
+    },
+  });
+  const data = getResponseData<{ urls?: string[] }>(response, {});
+  return data.urls?.[0] || null;
+};
+
+export const getOnlineFriends = async (userId?: Id): Promise<Friend[]> => {
   if (isMockMode) {
     return mockFriends;
   }
 
   try {
-    const response = await axiosAPI.get("/api/users/online-friends");
+    const currentUser = getStoredUser();
+    const resolvedUserId = userId || currentUser?.idUser;
+    const response = await axiosAPI.get(
+      resolvedUserId
+        ? `/api/users/${resolvedUserId}/online-friends`
+        : "/api/users/online-friends"
+    );
     return getResponseData<Friend[]>(response, []);
   } catch (error) {
     console.error("Lỗi khi lấy danh sách bạn bè online:", error);

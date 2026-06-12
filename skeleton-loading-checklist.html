@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checklist Skeleton Loading FE</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7fb;
+        --panel: #ffffff;
+        --text: #172033;
+        --muted: #667085;
+        --border: #d9deea;
+        --accent: #2563eb;
+        --done: #16a34a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.5;
+      }
+
+      main {
+        width: min(980px, calc(100% - 32px));
+        margin: 32px auto;
+      }
+
+      header {
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 30px;
+        line-height: 1.2;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      section {
+        margin-top: 18px;
+        padding: 20px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: var(--panel);
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 19px;
+      }
+
+      ul {
+        display: grid;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      label {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      input {
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+        accent-color: var(--accent);
+      }
+
+      .note {
+        display: block;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      input:checked + span {
+        color: var(--done);
+        text-decoration: line-through;
+      }
+
+      code {
+        padding: 2px 5px;
+        border-radius: 5px;
+        background: #edf1f7;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Checklist Skeleton Loading / Skeleton Screen FE</h1>
+        <p class="subtitle">
+          Dùng cho dự án React ở <code>DACS2/DACS2</code>. Asset logo loading nằm tại
+          <code>src/assets/imgs/pqt.svg</code>, favicon/manifest dùng
+          <code>public/pqt.svg</code>.
+        </p>
+      </header>
+
+      <section>
+        <h2>1. Chuẩn bị component dùng chung</h2>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Tạo thư mục <code>src/components/ui/loading</code>.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Tạo <code>SkeletonBlock</code> cho khối chữ, ảnh, card, button giả.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Tạo <code>SkeletonAvatar</code>, <code>SkeletonText</code>, <code>SkeletonCard</code>.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Tạo <code>LogoLoading</code> dùng <code>pqt.svg</code> cho trạng thái tải chung.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Export toàn bộ loading component qua file <code>index.ts</code>.</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. CSS / Animation</h2>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Thêm class skeleton shimmer/pulse trong <code>src/index.css</code>.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Đảm bảo màu skeleton tương thích light/dark theme.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Thêm animation riêng cho logo loading: xoay nhẹ, pulse hoặc breathe.</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Áp dụng vào màn chính</h2>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>HomePageUI</code>: skeleton feed bài viết, sidebar, form tạo bài.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>ProfileUI</code>: skeleton cover, avatar, thông tin cá nhân, danh sách post.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>FriendsUI</code> và <code>UserSearchUI</code>: skeleton danh sách user.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>MessagesUI</code> và <code>ChatUI</code>: skeleton danh sách chat và khung tin nhắn.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>NotificationsUI</code>: skeleton danh sách thông báo.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span><code>PostDetailUI</code>: skeleton chi tiết bài viết, comment và reply.</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Loading asset/media bằng pqt.svg</h2>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Tạo <code>ImageWithLoading</code> để hiện skeleton hoặc <code>pqt.svg</code> trước khi ảnh load xong.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Dùng fallback avatar/default image khi ảnh lỗi.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Dùng <code>LogoLoading</code> khi lazy-load page, route, upload hoặc xử lý media.</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Kiểm thử</h2>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Chạy <code>npm run build</code> để kiểm tra TypeScript/build.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span>Kiểm tra loading ở mạng chậm bằng DevTools throttling.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span>Kiểm tra responsive mobile/desktop và dark/light theme.</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

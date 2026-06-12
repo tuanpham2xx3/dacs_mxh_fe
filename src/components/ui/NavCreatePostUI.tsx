@@ -1,5 +1,7 @@
 import React from "react";
 import { FaPhotoVideo, FaSmile } from "react-icons/fa";
+import defaultAvatar from "../../assets/imgs/avatardf.png";
+import { getImageSource } from "../../utils/media";
 import { getStoredUser } from "../../utils/storage";
 
 type NavCreatePostUIProps = {
@@ -13,7 +15,7 @@ const NavCreatePostUI = ({ setFormCreatePostVisible }: NavCreatePostUIProps) => 
     <div className="app-card mb-4 p-4">
       <div className="mb-4 flex items-center gap-4">
         <img
-          src={parsedInfoUser?.avatar || "/placeholder.svg"}
+          src={getImageSource(parsedInfoUser?.avatar, defaultAvatar)}
           alt={parsedInfoUser?.fullName || "Ảnh đại diện"}
           className="h-10 w-10 rounded-full object-cover"
         />

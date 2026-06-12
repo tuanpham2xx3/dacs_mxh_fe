@@ -1,23 +1,29 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { FaSearch, FaUserPlus } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
+import defaultAvatar from "../../assets/imgs/avatardf.png";
 import {
   getSuggestedFriends,
   searchUsersByName,
   sendFriendRequest,
 } from "../../services/userService";
 import type { Friend, User } from "../../types";
+import { getImageSource } from "../../utils/media";
 import { getStoredUser } from "../../utils/storage";
+import { UserListSkeleton } from "./loading";
 
 type UserSearchUIProps = {
   user?: User | null;
 };
 
 const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
+  const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
   const [searchResults, setSearchResults] = useState<Friend[]>([]);
   const [suggestedFriends, setSuggestedFriends] = useState<Friend[]>([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [isLoadingSuggestions, setIsLoadingSuggestions] = useState(true);
   const [isSearching, setIsSearching] = useState(false);
   const [user, setUser] = useState<User | null>(initialUser || null);
   const [error, setError] = useState<string | null>(null);
@@ -30,17 +36,22 @@ const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
 
   useEffect(() => {
     const loadSuggestedFriends = async () => {
+      setIsLoadingSuggestions(true);
       try {
         const suggestions = await getSuggestedFriends();
         setSuggestedFriends(Array.isArray(suggestions) ? suggestions : []);
       } catch (error) {
         console.error("Error loading suggested friends:", error);
         setError("Không thể tải gợi ý kết bạn. Vui lòng thử lại sau.");
+      } finally {
+        setIsLoadingSuggestions(false);
       }
     };
 
     if (user) {
       loadSuggestedFriends();
+    } else {
+      setIsLoadingSuggestions(false);
     }
   }, [user]);
 
@@ -123,12 +134,16 @@ const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
       key={profile.idUser}
       className="app-card-soft flex items-center justify-between gap-3 p-4"
     >
-      <div className="flex min-w-0 items-center gap-3">
+      <button
+        className="flex min-w-0 flex-1 items-center gap-3 text-left"
+        onClick={() => profile.idUser && navigate(`/profile/${profile.idUser}`)}
+        type="button"
+      >
         <img
-          src={
-            profile.avatar ||
-            `https://api.dicebear.com/6.x/avataaars/svg?seed=${profile.idUser}`
-          }
+          src={getImageSource(
+            profile.avatar,
+            `https://api.dicebear.com/6.x/avataaars/svg?seed=${profile.idUser || defaultAvatar}`
+          )}
           alt={profile.fullName || "Người dùng"}
           className="h-12 w-12 rounded-full object-cover"
         />
@@ -140,7 +155,7 @@ const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
             </p>
           )}
         </div>
-      </div>
+      </button>
 
       {!profile.friendRequestSent ? (
         <button
@@ -180,7 +195,7 @@ const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
 
       <div className="space-y-4">
         {isSearching ? (
-          <div className="py-4 text-center text-zinc-500">Đang tìm kiếm...</div>
+          <UserListSkeleton count={3} />
         ) : searchResults.length > 0 ? (
           <div>
             <h2 className="mb-4 text-lg font-bold text-white">Kết quả tìm kiếm</h2>
@@ -192,6 +207,8 @@ const UserSearchUI = ({ user: initialUser }: UserSearchUIProps) => {
           <div className="py-4 text-center text-zinc-500">
             Không tìm thấy người dùng nào.
           </div>
+        ) : isLoadingSuggestions ? (
+          <UserListSkeleton count={4} />
         ) : suggestedFriends.length > 0 ? (
           <div>
             <h2 className="mb-4 text-lg font-bold text-white">Gợi ý kết bạn</h2>

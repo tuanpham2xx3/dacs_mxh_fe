@@ -6,6 +6,8 @@ import { getStoredUser } from "../utils/storage";
 import { SOCKET_URL } from "./apiConfig";
 
 type AppSocket = Socket<ServerToClientEvents, ClientToServerEvents>;
+const isTestMode =
+  typeof process !== "undefined" && process.env.NODE_ENV === "test";
 
 class SocketService {
   private socket: AppSocket | null = null;
@@ -78,8 +80,9 @@ class SocketService {
 }
 
 const socketService = new SocketService();
-const socket = isMockMode
-  ? (mockSocket as unknown as AppSocket)
-  : socketService.getSocket();
+const socket =
+  isMockMode || isTestMode
+    ? (mockSocket as unknown as AppSocket)
+    : socketService.getSocket();
 
 export default socket;

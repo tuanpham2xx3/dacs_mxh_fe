@@ -1,158 +1,545 @@
 Browserslist: browsers data (caniuse-lite) is 20 months old. Please run:
   npx update-browserslist-db@latest
   Why you should do it regularly: https://github.com/browserslist/update-db#readme
-(node:28160) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:17188) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:28160) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-ERROR in src/App.tsx:3:31
-TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
-  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
-   [90m 2 |[39m
-  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
-   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
-   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
-   [90m 6 |[39m[0m
+(node:17188) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+ERROR in src/components/ui/ProfileUI.tsx:499:10
+TS2304: Cannot find name 'ThemeToggle'.
+  [0m [90m 497 |[39m     [33m<[39m[33mmain[39m className[33m=[39m[32m"app-page min-h-[100dvh] px-4 py-6"[39m[33m>[39m
+   [90m 498 |[39m       [33m<[39m[33mdiv[39m className[33m=[39m[32m"fixed right-4 top-4 z-50"[39m[33m>[39m
+  [31m[1m>[22m[39m[90m 499 |[39m         [33m<[39m[33mThemeToggle[39m [33m/[39m[33m>[39m
+   [90m     |[39m          [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 500 |[39m       [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 501 |[39m       [33m<[39m[33mdiv[39m className[33m=[39m[32m"mx-auto max-w-6xl"[39m[33m>[39m
+   [90m 502 |[39m         [33m<[39m[33msection[39m className[33m=[39m[32m"app-card mb-6 overflow-hidden"[39m[33m>[39m[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/App.tsx:8:8
+TS1192: Module '"C:/Users/phamt/Downloads/doancs1/DACS2/DACS2/src/components/ui/ProfileUI"' has no default export.
+  [0m [90m  6 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m  7 |[39m
+  [31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33mProfileUI[39m [36mfrom[39m [32m"./components/ui/ProfileUI"[39m[33m;[39m
+   [90m    |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  9 |[39m [36mimport[39m [33mSignUp[39m [36mfrom[39m [32m"./components/ui/SignUp"[39m[33m;[39m
+   [90m 10 |[39m [36mimport[39m { refreshStoredUser } [36mfrom[39m [32m"./services/userService"[39m[33m;[39m
+   [90m 11 |[39m [36mimport[39m { getStoredToken } [36mfrom[39m [32m"./utils/storage"[39m[33m;[39m[0m
 
-ERROR in src/App.tsx:3:31
-TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
-  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
-   [90m 2 |[39m
-  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
-   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
-   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
-   [90m 6 |[39m[0m
+ERROR in src/components/ui/ProfileUI.tsx
+TS1005: '</' expected.
 
-ERROR in src/components/ui/SignUp.tsx:184:30
-TS2554: Expected 4 arguments, but got 3.
-  [0m [90m 182 |[39m
-   [90m 183 |[39m             [33m<[39m[33mbutton[39m
-  [31m[1m>[22m[39m[90m 184 |[39m               onClick[33m=[39m{() [33m=>[39m handleSubmitSignUp(formData[33m,[39m setStep[33m,[39m setLoading)}
-   [90m     |[39m                              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 185 |[39m               className[33m=[39m[32m"app-primary-button w-full px-4 py-3 disabled:cursor-not-allowed disabled:opacity-60"[39m
-   [90m 186 |[39m               disabled[33m=[39m{loading}
-   [90m 187 |[39m               type[33m=[39m[32m"button"[39m[0m
+ERROR in src/components/ui/ProfileUI.tsx:503:6
+TS17008: JSX element 'div' has no corresponding closing tag.
+  [0m [90m 501 |[39m
+   [90m 502 |[39m   [36mreturn[39m (
+  [31m[1m>[22m[39m[90m 503 |[39m     [33m<[39m[33mdiv[39m className[33m=[39m[32m"app-page min-h-[100dvh]"[39m[33m>[39m
+   [90m     |[39m      [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 504 |[39m       [33m<[39m[33mHeaderUI[39m showShortcuts [33m/[39m[33m>[39m
+   [90m 505 |[39m       [33m<[39m[33mmain[39m className[33m=[39m[32m"px-4 pb-6 pt-20"[39m[33m>[39m
+   [90m 506 |[39m       [33m<[39m[33mdiv[39m className[33m=[39m[32m"mx-auto max-w-6xl"[39m[33m>[39m[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/ProfileUI.tsx:784:1
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 782 |[39m     [33m<[39m[33m/[39m[33mmain[39m[33m>[39m
+   [90m 783 |[39m   )[33m;[39m
+  [31m[1m>[22m[39m[90m 784 |[39m }[33m;[39m
+   [90m     |[39m [31m[1m^[22m[39m
+   [90m 785 |[39m
+   [90m 786 |[39m [36mexport[39m [36mdefault[39m [33mProfileUI[39m[33m;[39m
+   [90m 787 |[39m[0m
 
-ERROR in src/App.tsx:3:31
-TS2307: Cannot find module './components/ui/ActivateAccountUI' or its corresponding type declarations.
-  [0m [90m 1 |[39m [36mimport[39m [33mForgottenUI[39m [36mfrom[39m [32m"./components/ui/ForgottenUI"[39m[33m;[39m
-   [90m 2 |[39m
-  [31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
-   [90m   |[39m                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 4 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
-   [90m 5 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
-   [90m 6 |[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:86:36
+TS2339: Property 'state' does not exist on type 'Location'.
+  [0m [90m 84 |[39m
+   [90m 85 |[39m   useEffect(() [33m=>[39m {
+  [31m[1m>[22m[39m[90m 86 |[39m     [36mconst[39m requestedTab [33m=[39m (location[33m.[39mstate [36mas[39m { activeTab[33m?[39m[33m:[39m [33mActiveTab[39m } [33m|[39m [36mnull[39m)[33m?[39m[33m.[39mactiveTab[33m;[39m
+   [90m    |[39m                                    [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 87 |[39m
+   [90m 88 |[39m     [36mif[39m (
+   [90m 89 |[39m       requestedTab [33m===[39m [32m"home"[39m [33m||[39m[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:97:35
+TS2339: Property 'state' does not exist on type 'Location'.
+  [0m [90m  95 |[39m       navigate(location[33m.[39mpathname[33m,[39m { replace[33m:[39m [36mtrue[39m[33m,[39m state[33m:[39m [36mnull[39m })[33m;[39m
+   [90m  96 |[39m     }
+  [31m[1m>[22m[39m[90m  97 |[39m   }[33m,[39m [location[33m.[39mpathname[33m,[39m location[33m.[39mstate[33m,[39m navigate])[33m;[39m
+   [90m     |[39m                                   [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m  98 |[39m
+   [90m  99 |[39m   [36mconst[39m loadPosts [33m=[39m [36masync[39m () [33m=>[39m {
+   [90m 100 |[39m     [36mtry[39m {[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:170:54
+TS2304: Cannot find name 'FaHome'.
+  [0m [90m 168 |[39m
+   [90m 169 |[39m   [36mconst[39m navItems [33m=[39m [
+  [31m[1m>[22m[39m[90m 170 |[39m     { id[33m:[39m [32m"home"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Trang chủ"[39m[33m,[39m icon[33m:[39m [33mFaHome[39m }[33m,[39m
+   [90m     |[39m                                                      [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 171 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m 172 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+   [90m 173 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:171:63
+TS2304: Cannot find name 'FaBell'.
+  [0m [90m 169 |[39m   [36mconst[39m navItems [33m=[39m [
+   [90m 170 |[39m     { id[33m:[39m [32m"home"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Trang chủ"[39m[33m,[39m icon[33m:[39m [33mFaHome[39m }[33m,[39m
+  [31m[1m>[22m[39m[90m 171 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m     |[39m                                                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 172 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+   [90m 173 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m
+   [90m 174 |[39m   ][33m;[39m[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mreturn[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:173:55
+TS2304: Cannot find name 'FaUserFriends'.
+  [0m [90m 171 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m 172 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+  [31m[1m>[22m[39m[90m 173 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m
+   [90m     |[39m                                                       [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 174 |[39m   ][33m;[39m
+   [90m 175 |[39m
+   [90m 176 |[39m   [36mconst[39m renderLeftPanel [33m=[39m () [33m=>[39m {[0m
 
-ERROR in src/services/loginService.ts:39:5
-TS2741: Property 'data' is missing in type '{ success: true; message: string; }' but required in type 'ApiResponse<unknown>'.
-  [0m [90m 37 |[39m )[33m:[39m [33mPromise[39m[33m<[39m[33mApiResponse[39m[33m<[39m[33munknown[39m[33m>>[39m [33m=>[39m {
-   [90m 38 |[39m   [36mif[39m (isMockMode) {
-  [31m[1m>[22m[39m[90m 39 |[39m     [36mreturn[39m {
-   [90m    |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 40 |[39m       success[33m:[39m [36mtrue[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 41 |[39m       message[33m:[39m [32m`Mock activation OTP sent to ${email}`[39m[33m,[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-  [31m[1m>[22m[39m[90m 42 |[39m     }[33m;[39m
-   [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
-   [90m 43 |[39m   }
-   [90m 44 |[39m
-   [90m 45 |[39m   [36mconst[39m response [33m=[39m [36mawait[39m axiosAPI[33m.[39mpost([32m"/v1/auth/resend-activation-otp"[39m[33m,[39m { email })[33m;[39m[0m
+ERROR in src/components/ui/HomePageUI.tsx:160:54
+TS2304: Cannot find name 'FaHome'.
+  [0m [90m 158 |[39m
+   [90m 159 |[39m   [36mconst[39m navItems [33m=[39m [
+  [31m[1m>[22m[39m[90m 160 |[39m     { id[33m:[39m [32m"home"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Trang chủ"[39m[33m,[39m icon[33m:[39m [33mFaHome[39m }[33m,[39m
+   [90m     |[39m                                                      [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 161 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m 162 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+   [90m 163 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:161:63
+TS2304: Cannot find name 'FaBell'.
+  [0m [90m 159 |[39m   [36mconst[39m navItems [33m=[39m [
+   [90m 160 |[39m     { id[33m:[39m [32m"home"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Trang chủ"[39m[33m,[39m icon[33m:[39m [33mFaHome[39m }[33m,[39m
+  [31m[1m>[22m[39m[90m 161 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m     |[39m                                                               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 162 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+   [90m 163 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m
+   [90m 164 |[39m   ][33m;[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:163:55
+TS2304: Cannot find name 'FaUserFriends'.
+  [0m [90m 161 |[39m     { id[33m:[39m [32m"notifications"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Thông báo"[39m[33m,[39m icon[33m:[39m [33mFaBell[39m }[33m,[39m
+   [90m 162 |[39m     { id[33m:[39m [32m"messages"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Tin nhắn"[39m[33m,[39m icon[33m:[39m [33mFaEnvelope[39m }[33m,[39m
+  [31m[1m>[22m[39m[90m 163 |[39m     { id[33m:[39m [32m"friends"[39m [36mas[39m [36mconst[39m[33m,[39m label[33m:[39m [32m"Kết bạn"[39m[33m,[39m icon[33m:[39m [33mFaUserFriends[39m }[33m,[39m
+   [90m     |[39m                                                       [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 164 |[39m   ][33m;[39m
+   [90m 165 |[39m
+   [90m 166 |[39m   [36mconst[39m renderLeftPanel [33m=[39m () [33m=>[39m {[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:216:14
+TS2304: Cannot find name 'navItems'.
+  [0m [90m 214 |[39m         [33m<[39m[33msection[39m className[33m=[39m[32m"app-card p-3"[39m[33m>[39m
+   [90m 215 |[39m           [33m<[39m[33mnav[39m className[33m=[39m[32m"space-y-2"[39m[33m>[39m
+  [31m[1m>[22m[39m[90m 216 |[39m             {navItems[33m.[39mmap((item) [33m=>[39m {
+   [90m     |[39m              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 217 |[39m               [36mconst[39m [33mIcon[39m [33m=[39m item[33m.[39micon[33m;[39m
+   [90m 218 |[39m               [36mreturn[39m (
+   [90m 219 |[39m                 [33m<[39m[33mbutton[39m[0m
+
+ERROR in src/App.tsx:5:8
+TS1192: Module '"C:/Users/phamt/Downloads/doancs1/DACS2/DACS2/src/components/ui/HomePageUI"' has no default export.
+  [0m [90m 3 |[39m [36mimport[39m [33mIncomingCallManager[39m [36mfrom[39m [32m"./components/IncomingCallManager"[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
+   [90m   |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36mimport[39m [33mProfileUI[39m [36mfrom[39m [32m"./components/ui/ProfileUI"[39m[33m;[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx
+TS1005: '</' expected.
+
+ERROR in src/components/ui/HomePageUI.tsx:353:12
+TS17008: JSX element 'div' has no corresponding closing tag.
+  [0m [90m 351 |[39m       [36mcase[39m [32m"messages"[39m[33m:[39m
+   [90m 352 |[39m         [36mreturn[39m (
+  [31m[1m>[22m[39m[90m 353 |[39m           [33m<[39m[33mdiv[39m className[33m=[39m[32m"space-y-4"[39m[33m>[39m
+   [90m     |[39m            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 354 |[39m             {renderMessageFriendRow()}
+   [90m 355 |[39m             {selectedChat [33m?[39m (
+   [90m 356 |[39m           [33m<[39m[33mdiv[39m className[33m=[39m[32m"h-[calc(100dvh-14rem)] min-h-[440px] max-h-[calc(100dvh-14rem)]"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:366:10
+TS1005: '}' expected.
+  [0m [90m 364 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 365 |[39m           [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+  [31m[1m>[22m[39m[90m 366 |[39m         )[33m;[39m
+   [90m     |[39m          [31m[1m^[22m[39m
+   [90m 367 |[39m       [36mcase[39m [32m"friends"[39m[33m:[39m
+   [90m 368 |[39m         [36mreturn[39m [33m<[39m[33mFriendsUI[39m user[33m=[39m{user} [33m/[39m[33m>[39m[33m;[39m
+   [90m 369 |[39m       [36mdefault[39m[33m:[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:371:5
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 369 |[39m       [36mdefault[39m[33m:[39m
+   [90m 370 |[39m         [36mreturn[39m [36mnull[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 371 |[39m     }
+   [90m     |[39m     [31m[1m^[22m[39m
+   [90m 372 |[39m   }[33m;[39m
+   [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:372:3
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 370 |[39m         [36mreturn[39m [36mnull[39m[33m;[39m
+   [90m 371 |[39m     }
+  [31m[1m>[22m[39m[90m 372 |[39m   }[33m;[39m
+   [90m     |[39m   [31m[1m^[22m[39m
+   [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {
+   [90m 375 |[39m     [36mreturn[39m ([0m
+
+ERROR in src/components/ui/HomePageUI.tsx:375:5
+TS1109: Expression expected.
+  [0m [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {
+  [31m[1m>[22m[39m[90m 375 |[39m     [36mreturn[39m (
+   [90m     |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 376 |[39m       [33m<[39m[33mdiv[39m className[33m=[39m[32m"app-page flex min-h-[100dvh] items-center justify-center"[39m[33m>[39m
+   [90m 377 |[39m         [33m<[39m[33mp[39m className[33m=[39m[32m"text-xl text-zinc-400"[39m[33m>[39m[33mVui[39m lòng đăng nhập để truy cập ứng dụng[33m.[39m[33m<[39m[33m/[39m[33mp[39m[33m>[39m
+   [90m 378 |[39m       [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:380:3
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 378 |[39m       [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 379 |[39m     )[33m;[39m
+  [31m[1m>[22m[39m[90m 380 |[39m   }
+   [90m     |[39m   [31m[1m^[22m[39m
+   [90m 381 |[39m
+   [90m 382 |[39m   [36mreturn[39m (
+   [90m 383 |[39m     [33m<[39m[33mdiv[39m className[33m=[39m[32m"app-page min-h-[100dvh]"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:386:25
+TS2367: This comparison appears to be unintentional because the types '"messages"' and '"home"' have no overlap.
+  [0m [90m 384 |[39m       [33m<[39m[33mHeaderUI[39m
+   [90m 385 |[39m         showShortcuts
+  [31m[1m>[22m[39m[90m 386 |[39m         activeShortcut[33m=[39m{activeTab [33m===[39m [32m"home"[39m [33m?[39m [36mnull[39m [33m:[39m activeTab}
+   [90m     |[39m                         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 387 |[39m       [33m/[39m[33m>[39m
+   [90m 388 |[39m       [33m<[39m[33mmain[39m className[33m=[39m[32m"mx-auto grid max-w-7xl grid-cols-12 items-start gap-4 px-4 pb-8 pt-20"[39m[33m>[39m
+   [90m 389 |[39m         [33m<[39m[33maside[39m className[33m=[39m[32m"home-sidebar col-span-12 lg:sticky lg:top-20 lg:col-span-3 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:pr-1"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:447:1
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 445 |[39m     [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 446 |[39m   )[33m;[39m
+  [31m[1m>[22m[39m[90m 447 |[39m }[33m;[39m
+   [90m     |[39m [31m[1m^[22m[39m
+   [90m 448 |[39m
+   [90m 449 |[39m [36mexport[39m [36mdefault[39m [33mHomePageUI[39m[33m;[39m
+   [90m 450 |[39m[0m
+
+ERROR in src/App.tsx:5:8
+TS1192: Module '"C:/Users/phamt/Downloads/doancs1/DACS2/DACS2/src/components/ui/HomePageUI"' has no default export.
+  [0m [90m 3 |[39m [36mimport[39m [33mIncomingCallManager[39m [36mfrom[39m [32m"./components/IncomingCallManager"[39m[33m;[39m
+   [90m 4 |[39m [36mimport[39m [33mActivateAccountUI[39m [36mfrom[39m [32m"./components/ui/ActivateAccountUI"[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m [33mHomePageUI[39m [36mfrom[39m [32m"./components/ui/HomePageUI"[39m[33m;[39m
+   [90m   |[39m        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 6 |[39m [36mimport[39m [33mLoginUI[39m [36mfrom[39m [32m"./components/ui/LoginUI"[39m[33m;[39m
+   [90m 7 |[39m
+   [90m 8 |[39m [36mimport[39m [33mProfileUI[39m [36mfrom[39m [32m"./components/ui/ProfileUI"[39m[33m;[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx
+TS1005: '</' expected.
+
+ERROR in src/components/ui/HomePageUI.tsx:353:12
+TS17008: JSX element 'div' has no corresponding closing tag.
+  [0m [90m 351 |[39m       [36mcase[39m [32m"messages"[39m[33m:[39m
+   [90m 352 |[39m         [36mreturn[39m (
+  [31m[1m>[22m[39m[90m 353 |[39m           [33m<[39m[33mdiv[39m className[33m=[39m[32m"space-y-4"[39m[33m>[39m
+   [90m     |[39m            [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 354 |[39m             {renderMessageFriendRow()}
+   [90m 355 |[39m             {selectedChat [33m?[39m (
+   [90m 356 |[39m           [33m<[39m[33mdiv[39m className[33m=[39m[32m"h-[calc(100dvh-14rem)] min-h-[440px] max-h-[calc(100dvh-14rem)]"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:366:10
+TS1005: '}' expected.
+  [0m [90m 364 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 365 |[39m           [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+  [31m[1m>[22m[39m[90m 366 |[39m         )[33m;[39m
+   [90m     |[39m          [31m[1m^[22m[39m
+   [90m 367 |[39m       [36mcase[39m [32m"friends"[39m[33m:[39m
+   [90m 368 |[39m         [36mreturn[39m [33m<[39m[33mFriendsUI[39m user[33m=[39m{user} [33m/[39m[33m>[39m[33m;[39m
+   [90m 369 |[39m       [36mdefault[39m[33m:[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:371:5
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 369 |[39m       [36mdefault[39m[33m:[39m
+   [90m 370 |[39m         [36mreturn[39m [36mnull[39m[33m;[39m
+  [31m[1m>[22m[39m[90m 371 |[39m     }
+   [90m     |[39m     [31m[1m^[22m[39m
+   [90m 372 |[39m   }[33m;[39m
+   [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:372:3
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 370 |[39m         [36mreturn[39m [36mnull[39m[33m;[39m
+   [90m 371 |[39m     }
+  [31m[1m>[22m[39m[90m 372 |[39m   }[33m;[39m
+   [90m     |[39m   [31m[1m^[22m[39m
+   [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {
+   [90m 375 |[39m     [36mreturn[39m ([0m
+
+ERROR in src/components/ui/HomePageUI.tsx:375:5
+TS1109: Expression expected.
+  [0m [90m 373 |[39m
+   [90m 374 |[39m   [36mif[39m ([33m![39muser) {
+  [31m[1m>[22m[39m[90m 375 |[39m     [36mreturn[39m (
+   [90m     |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 376 |[39m       [33m<[39m[33mdiv[39m className[33m=[39m[32m"app-page flex min-h-[100dvh] items-center justify-center"[39m[33m>[39m
+   [90m 377 |[39m         [33m<[39m[33mp[39m className[33m=[39m[32m"text-xl text-zinc-400"[39m[33m>[39m[33mVui[39m lòng đăng nhập để truy cập ứng dụng[33m.[39m[33m<[39m[33m/[39m[33mp[39m[33m>[39m
+   [90m 378 |[39m       [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:380:3
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 378 |[39m       [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 379 |[39m     )[33m;[39m
+  [31m[1m>[22m[39m[90m 380 |[39m   }
+   [90m     |[39m   [31m[1m^[22m[39m
+   [90m 381 |[39m
+   [90m 382 |[39m   [36mreturn[39m (
+   [90m 383 |[39m     [33m<[39m[33mdiv[39m className[33m=[39m[32m"app-page min-h-[100dvh]"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:386:25
+TS2367: This comparison appears to be unintentional because the types '"messages"' and '"home"' have no overlap.
+  [0m [90m 384 |[39m       [33m<[39m[33mHeaderUI[39m
+   [90m 385 |[39m         showShortcuts
+  [31m[1m>[22m[39m[90m 386 |[39m         activeShortcut[33m=[39m{activeTab [33m===[39m [32m"home"[39m [33m?[39m [36mnull[39m [33m:[39m activeTab}
+   [90m     |[39m                         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 387 |[39m       [33m/[39m[33m>[39m
+   [90m 388 |[39m       [33m<[39m[33mmain[39m className[33m=[39m[32m"mx-auto grid max-w-7xl grid-cols-12 items-start gap-4 px-4 pb-8 pt-20"[39m[33m>[39m
+   [90m 389 |[39m         [33m<[39m[33maside[39m className[33m=[39m[32m"home-sidebar col-span-12 lg:sticky lg:top-20 lg:col-span-3 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:pr-1"[39m[33m>[39m[0m
+
+ERROR in src/components/ui/HomePageUI.tsx:447:1
+TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [0m [90m 445 |[39m     [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+   [90m 446 |[39m   )[33m;[39m
+  [31m[1m>[22m[39m[90m 447 |[39m }[33m;[39m
+   [90m     |[39m [31m[1m^[22m[39m
+   [90m 448 |[39m
+   [90m 449 |[39m [36mexport[39m [36mdefault[39m [33mHomePageUI[39m[33m;[39m
+   [90m 450 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:49:15
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 47 |[39m
+   [90m 48 |[39m     socket[33m.[39mon([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 49 |[39m     socket[33m.[39mon([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 50 |[39m     socket[33m.[39memit([32m"getCommentsAll"[39m[33m,[39m { postId })[33m;[39m
+   [90m 51 |[39m
+   [90m 52 |[39m     timeoutId [33m=[39m window[33m.[39msetTimeout(() [33m=>[39m {[0m
+
+ERROR in src/components/ui/postComponents/SubPost.tsx:63:18
+TS2345: Argument of type '"commentsError"' is not assignable to parameter of type 'ReservedOrUserEventNames<SocketReservedEvents, ServerToClientEvents>'.
+  [0m [90m 61 |[39m
+   [90m 62 |[39m       socket[33m.[39moff([32m"receiveCommentsList"[39m[33m,[39m handleReceiveCommentsList)[33m;[39m
+  [31m[1m>[22m[39m[90m 63 |[39m       socket[33m.[39moff([32m"commentsError"[39m[33m,[39m handleCommentsError)[33m;[39m
+   [90m    |[39m                  [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   [90m 64 |[39m     }[33m;[39m
+   [90m 65 |[39m   }[33m,[39m [postId])[33m;[39m
+   [90m 66 |[39m[0m
 

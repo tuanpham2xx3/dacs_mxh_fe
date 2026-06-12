@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from "react";
 import Edit from "../../../../../assets/imgs/edit.png";
+import defaultAvatar from "../../../../../assets/imgs/avatardf.png";
 import More from "../../../../../assets/imgs/more.png";
 import Video from "../../../../../assets/imgs/video.png";
 import type { User } from "../../../../../types";
+import { getImageSource } from "../../../../../utils/media";
 import { getStoredUser } from "../../../../../utils/storage";
 
 const UserInfo = () => {
@@ -20,7 +22,7 @@ const UserInfo = () => {
     <div className="flex items-center justify-between p-5">
       <div className="flex items-center gap-5">
         <img
-          src={user.avatar}
+          src={getImageSource(user.avatar, defaultAvatar)}
           alt={user.fullName || "Ảnh đại diện"}
           className="h-[50px] w-[50px] rounded-full object-cover"
         />

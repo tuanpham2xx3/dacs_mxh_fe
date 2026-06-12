@@ -16,7 +16,14 @@ export type {
   Post,
   PostFeedItem,
   PostFeedMap,
+  ProfileMediaItem,
+  ProfileStats,
   SharedPostContent,
 } from "./post";
-export type { ClientToServerEvents, ServerToClientEvents } from "./socket";
+export type {
+  CallSignalPayload,
+  ChatSendPayload,
+  ClientToServerEvents,
+  ServerToClientEvents,
+} from "./socket";
 export type { Friend, FriendCount, FriendRequest, User } from "./user";

@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
-import { Image, X } from "lucide-react";
+import { Image, Type, X } from "lucide-react";
 import socket from "../../services/socket";
+import defaultAvatar from "../../assets/imgs/avatardf.png";
 import { useTheme } from "../../theme/ThemeProvider";
 import type { User } from "../../types";
+import { getImageSource } from "../../utils/media";
 import { getStoredUser } from "../../utils/storage";
 import { getDefaultPostTone, isDefaultPostTone, type PostTone } from "../../utils/themeColors";
+import VisibilitySelect, { type VisibilityValue } from "./VisibilitySelect";
 
 type SelectedFile = {
   file: File;
@@ -27,6 +30,7 @@ const FormCreatePost = ({
   const [selectedFiles, setSelectedFiles] = useState<SelectedFile[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [postTone, setPostTone] = useState<PostTone>(() => getDefaultPostTone(theme));
+  const [visibility, setVisibility] = useState<VisibilityValue>("public");
   const [user, setUser] = useState<User | null>(initialUser || null);
   const { backgroundColor, textColor } = postTone;
 
@@ -81,6 +85,7 @@ const FormCreatePost = ({
         idUser: user.idUser,
         textColor,
         backgroundColor,
+        visibility,
         listFileUrl: mediaFiles,
         comments: [],
         createdAt: timestamp,
@@ -134,31 +139,33 @@ const FormCreatePost = ({
 
         <div className="flex items-center gap-3 p-5">
           <img
-            src={user?.avatar || "/placeholder.svg?height=40&width=40"}
+            src={getImageSource(user?.avatar, defaultAvatar)}
             alt={user?.fullName || "Ảnh đại diện"}
             className="h-11 w-11 rounded-full object-cover ring-2 ring-white/10"
           />
           <div>
             <div className="font-semibold text-white">{user?.fullName || "Người dùng"}</div>
-            <div className="text-sm text-zinc-500">Đăng công khai</div>
+            <VisibilitySelect
+              value={visibility}
+              onChange={setVisibility}
+              className="mt-1 w-40"
+              buttonClassName="min-h-8 rounded-lg px-2 py-1"
+            />
           </div>
         </div>
 
-        <div className="px-5">
-          <textarea
-            placeholder="Bạn đang nghĩ gì?"
-            value={postText}
-            onChange={(event) => setPostText(event.target.value)}
-            style={{ color: textColor, backgroundColor }}
-            className="min-h-[150px] w-full resize-none rounded-2xl border border-white/10 p-4 text-lg outline-none focus:border-violet-400"
-          />
-        </div>
-
-        <div className="grid gap-3 p-5 sm:grid-cols-2">
-          <label className="app-card-soft flex items-center justify-between p-3 text-sm text-zinc-300">
-            Màu chữ
+        <div className="grid gap-3 px-5 pb-5 sm:grid-cols-2">
+          <label className="app-card-soft flex cursor-pointer items-center justify-between p-3 text-sm text-zinc-300">
+            <span className="inline-flex items-center gap-2 font-semibold">
+              <Type className="h-5 w-5" />
+            </span>
+            <span
+              className="h-8 w-8 rounded-lg border border-white/20"
+              style={{ backgroundColor: textColor }}
+              aria-hidden="true"
+            />
             <input
-              className="h-8 w-10 cursor-pointer rounded"
+              className="sr-only"
               type="color"
               value={textColor}
               onChange={(event) =>
@@ -169,10 +176,15 @@ const FormCreatePost = ({
               }
             />
           </label>
-          <label className="app-card-soft flex items-center justify-between p-3 text-sm text-zinc-300">
-            Màu nền
+          <label className="app-card-soft flex cursor-pointer items-center justify-between p-3 text-sm text-zinc-300">
+            <span className="font-semibold">Màu nền</span>
+            <span
+              className="h-8 w-8 rounded-full border border-white/20"
+              style={{ backgroundColor }}
+              aria-hidden="true"
+            />
             <input
-              className="h-8 w-10 cursor-pointer rounded"
+              className="sr-only"
               type="color"
               value={backgroundColor}
               onChange={(event) =>
@@ -185,7 +197,17 @@ const FormCreatePost = ({
           </label>
         </div>
 
-        <div className="mx-5 rounded-2xl border border-white/10 p-4">
+        <div className="px-5">
+          <textarea
+            placeholder="Bạn đang nghĩ gì?"
+            value={postText}
+            onChange={(event) => setPostText(event.target.value)}
+            style={{ color: textColor, backgroundColor }}
+            className="min-h-[150px] w-full resize-none rounded-2xl border border-white/10 p-4 text-lg outline-none focus:border-violet-400"
+          />
+        </div>
+
+        <div className="mx-5 mt-5 rounded-2xl border border-white/10 p-4">
           <div className="text-center">
             <label
               htmlFor="file-upload"

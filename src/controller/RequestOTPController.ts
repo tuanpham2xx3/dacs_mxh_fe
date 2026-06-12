@@ -1,5 +1,6 @@
 import type { Dispatch, FormEvent, SetStateAction } from "react";
 import { requestOTP } from "../services/loginService";
+import { showAppAlert } from "../utils/appDialog";
 
 type AxiosLikeError = {
   response?: {
@@ -20,11 +21,17 @@ export const HandleRequestOtp = async (
 
   try {
     const response = await requestOTP(email);
-    alert(response.data.message);
+    await showAppAlert({
+      message: response.data.message,
+      variant: "success",
+    });
     setStep(2);
   } catch (error) {
     const apiError = error as AxiosLikeError;
-    alert(apiError.response?.data?.message || "Request failed.");
+    await showAppAlert({
+      message: apiError.response?.data?.message || "Request failed.",
+      variant: "danger",
+    });
   } finally {
     setLoading(false);
   }

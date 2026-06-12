@@ -1,5 +1,5 @@
 import axios from "axios";
-import { getStoredToken } from "../utils/storage";
+import { clearAuthStorage, getStoredToken } from "../utils/storage";
 import { API_BASE_URL } from "./apiConfig";
 
 const configAxios = {
@@ -23,7 +23,16 @@ axiosAPI.interceptors.request.use((config) => {
 
 axiosAPI.interceptors.response.use(
   (res) => res.data,
-  (err) => Promise.reject(err)
+  (err) => {
+    const status = err?.response?.status;
+
+    if ((status === 401 || status === 403) && window.location.pathname !== "/login") {
+      clearAuthStorage();
+      window.location.replace("/login");
+    }
+
+    return Promise.reject(err);
+  }
 );
 
 export default axiosAPI;

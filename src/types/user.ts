@@ -6,10 +6,31 @@ export interface User {
   fullName?: string;
   email?: string;
   avatar?: string;
+  background?: string;
+  nickname?: string;
+  birthday?: string;
+  residence?: string;
+  education?: string;
+  workplace?: string;
+  website?: string;
+  bio?: string;
   dateOfBirth?: string;
   gender?: "Male" | "Female" | string;
+  friendStatus?: string;
+  friendCount?: number;
+  follow?: number;
+  introVisibility?: "public" | "friends" | "private";
+  friendsVisibility?: "public" | "friends" | "private";
+  photosVisibility?: "public" | "friends" | "private";
+  isOwner?: boolean;
+  isFriend?: boolean;
+  canViewIntro?: boolean;
+  canViewFriends?: boolean;
+  canViewPhotos?: boolean;
   photos?: number;
   likes?: number;
+  photoCount?: number;
+  likeCount?: number;
 }
 
 export interface Friend extends Partial<User> {

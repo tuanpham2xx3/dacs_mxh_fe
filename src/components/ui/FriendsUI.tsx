@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { FaCheck, FaTimes, FaUserClock, FaUserFriends, FaUserPlus } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
+import defaultAvatar from "../../assets/imgs/avatardf.png";
 import {
   getFriendRequests,
   getSuggestedFriends,
@@ -8,13 +10,16 @@ import {
   sendFriendRequest,
 } from "../../services/userService";
 import type { Friend, FriendRequest, User } from "../../types";
+import { getImageSource } from "../../utils/media";
 import { getStoredUser } from "../../utils/storage";
+import { UserListSkeleton } from "./loading";
 
 type FriendsUIProps = {
   user?: User | null;
 };
 
 const FriendsUI = ({ user: initialUser }: FriendsUIProps) => {
+  const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState<"requests" | "suggestions">("requests");
   const [friendRequests, setFriendRequests] = useState<FriendRequest[]>([]);
   const [suggestedFriends, setSuggestedFriends] = useState<Friend[]>([]);
@@ -96,19 +101,26 @@ const FriendsUI = ({ user: initialUser }: FriendsUIProps) => {
     <div className="space-y-4">
       <h3 className="text-lg font-bold text-white">Lời mời kết bạn</h3>
       {isLoading ? (
-        <p className="text-center text-zinc-500">Đang tải lời mời...</p>
+        <UserListSkeleton count={3} />
       ) : friendRequests.length === 0 ? (
         <p className="text-center text-zinc-500">Không có lời mời kết bạn nào.</p>
       ) : (
         friendRequests.map((request) => (
           <div key={request.requester_id} className="app-card-soft flex items-start gap-3 p-4">
             <img
-              src={request.avatar || "/default-avatar.png"}
+              src={getImageSource(request.avatar, defaultAvatar)}
               alt={request.fullName || "Người dùng"}
-              className="h-12 w-12 rounded-full object-cover"
+              className="h-12 w-12 cursor-pointer rounded-full object-cover"
+              onClick={() => navigate(`/profile/${request.requester_id}`)}
             />
             <div className="min-w-0 flex-1">
-              <h4 className="font-semibold text-white">{request.fullName}</h4>
+              <button
+                className="font-semibold text-white"
+                onClick={() => navigate(`/profile/${request.requester_id}`)}
+                type="button"
+              >
+                {request.fullName}
+              </button>
               <p className="text-sm text-zinc-500">
                 {request.mutualFriends || 0} bạn chung
               </p>
@@ -141,7 +153,7 @@ const FriendsUI = ({ user: initialUser }: FriendsUIProps) => {
 
   const renderSuggestedFriends = () => {
     if (isLoading) {
-      return <div className="text-center text-zinc-500">Đang tải gợi ý kết bạn...</div>;
+      return <UserListSkeleton count={4} />;
     }
 
     if (error) {
@@ -158,12 +170,13 @@ const FriendsUI = ({ user: initialUser }: FriendsUIProps) => {
           <div key={friend.idUser} className="app-card-soft p-4">
             <div className="flex items-center gap-3">
               <img
-                src={
-                  friend.avatar ||
+                src={getImageSource(
+                  friend.avatar,
                   `https://api.dicebear.com/6.x/avataaars/svg?seed=${friend.idUser}`
-                }
+                )}
                 alt={friend.fullName || "Người dùng"}
-                className="h-12 w-12 rounded-full object-cover"
+                className="h-12 w-12 cursor-pointer rounded-full object-cover"
+                onClick={() => friend.idUser && navigate(`/profile/${friend.idUser}`)}
               />
 
               <div className="min-w-0 flex-1">
@@ -201,27 +214,37 @@ const FriendsUI = ({ user: initialUser }: FriendsUIProps) => {
   };
 
   return (
-    <div className="app-card h-full">
-      <div className="grid grid-cols-2 border-b border-white/10">
+    <div className="app-card h-full overflow-hidden">
+      <div className="grid grid-cols-2 border-b border-white/10 bg-[var(--app-card-soft-bg)] p-2">
         <button
-          className={`flex items-center justify-center gap-2 px-3 py-4 text-sm font-semibold ${
-            activeTab === "requests" ? "app-tab-active" : "app-tab"
+          className={`relative flex h-12 items-center justify-center gap-2 rounded-lg px-3 text-sm font-semibold transition-colors ${
+            activeTab === "requests"
+              ? "bg-violet-500/15 text-white"
+              : "text-zinc-500 hover:bg-white/5 hover:text-white"
           }`}
           onClick={() => setActiveTab("requests")}
           type="button"
         >
           <FaUserClock />
           Lời mời
+          {activeTab === "requests" && (
+            <span className="absolute bottom-1.5 h-0.5 w-10 rounded-full bg-violet-400" />
+          )}
         </button>
         <button
-          className={`flex items-center justify-center gap-2 px-3 py-4 text-sm font-semibold ${
-            activeTab === "suggestions" ? "app-tab-active" : "app-tab"
+          className={`relative flex h-12 items-center justify-center gap-2 rounded-lg px-3 text-sm font-semibold transition-colors ${
+            activeTab === "suggestions"
+              ? "bg-violet-500/15 text-white"
+              : "text-zinc-500 hover:bg-white/5 hover:text-white"
           }`}
           onClick={() => setActiveTab("suggestions")}
           type="button"
         >
           <FaUserFriends />
           Gợi ý
+          {activeTab === "suggestions" && (
+            <span className="absolute bottom-1.5 h-0.5 w-10 rounded-full bg-violet-400" />
+          )}
         </button>
       </div>
 

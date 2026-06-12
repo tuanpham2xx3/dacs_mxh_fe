@@ -15,7 +15,7 @@ type ThemeContextValue = {
   toggleTheme: () => void;
 };
 
-const THEME_STORAGE_KEY = "itn-theme";
+const THEME_STORAGE_KEY = "pqt-theme";
 const DEFAULT_THEME: AppTheme = "dark";
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
